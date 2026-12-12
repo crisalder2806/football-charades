@@ -1,0 +1,6554 @@
+{
+ "Q7156": {
+  "club": "FC Barcelona",
+  "players": [
+   {
+    "qid": "Q110258306",
+    "name": "Joan Garcia"
+   },
+   {
+    "qid": "Q6298063",
+    "name": "João Cancelo"
+   },
+   {
+    "qid": "Q105681392",
+    "name": "Alejandro Balde"
+   },
+   {
+    "qid": "Q122175057",
+    "name": "Brian Fariñas"
+   },
+   {
+    "qid": "Q118473161",
+    "name": "Pau Cubarsí"
+   },
+   {
+    "qid": "Q108111889",
+    "name": "Gavi"
+   },
+   {
+    "qid": "Q117312887",
+    "name": "Fermín López"
+   },
+   {
+    "qid": "Q66606355",
+    "name": "Pedri"
+   },
+   {
+    "qid": "Q19708656",
+    "name": "Gabriel Jesus"
+   },
+   {
+    "qid": "Q113704154",
+    "name": "Lamine Yamal"
+   },
+   {
+    "qid": "Q28861547",
+    "name": "Raphinha"
+   },
+   {
+    "qid": "Q136221128",
+    "name": "Xavi Espart"
+   },
+   {
+    "qid": "Q188997",
+    "name": "Wojciech Szczęsny"
+   },
+   {
+    "qid": "Q56424307",
+    "name": "Karim Adeyemi"
+   },
+   {
+    "qid": "Q16063229",
+    "name": "Andreas Christensen"
+   },
+   {
+    "qid": "Q20994118",
+    "name": "Rodri"
+   },
+   {
+    "qid": "Q45179405",
+    "name": "Anthony Gordon"
+   },
+   {
+    "qid": "Q121943745",
+    "name": "Gerard Martín"
+   },
+   {
+    "qid": "Q109659531",
+    "name": "Roony Bardghji"
+   },
+   {
+    "qid": "Q19560313",
+    "name": "Dani Olmo"
+   },
+   {
+    "qid": "Q19898898",
+    "name": "Frenkie de Jong"
+   },
+   {
+    "qid": "Q121982284",
+    "name": "Marc Bernal"
+   },
+   {
+    "qid": "Q47170176",
+    "name": "Jules Koundé"
+   },
+   {
+    "qid": "Q59938996",
+    "name": "Eric Garcia"
+   },
+   {
+    "qid": "Q18207229",
+    "name": "Dominik Livaković"
+   },
+   {
+    "qid": "Q125822693",
+    "name": "Jesse Bisiwu"
+   },
+   {
+    "qid": "Q134513932",
+    "name": "Hamza Abdelkarim"
+   },
+   {
+    "qid": "Q134463474",
+    "name": "Ebrima Tunkara"
+   },
+   {
+    "qid": "Q136379950",
+    "name": "Eder Aller"
+   },
+   {
+    "qid": "Q136389010",
+    "name": "Orian Goren"
+   },
+   {
+    "qid": "Q140960933",
+    "name": "Jordi Pesquer"
+   },
+   {
+    "qid": null,
+    "name": "Iker Rodríguez"
+   },
+   {
+    "qid": "Q107282807",
+    "name": "Shane Kluivert"
+   },
+   {
+    "qid": "Q141507462",
+    "name": "Pedro Villar"
+   },
+   {
+    "qid": "Q124851730",
+    "name": "Landry Farré"
+   },
+   {
+    "qid": "Q141496719",
+    "name": "Guillem Víctor"
+   },
+   {
+    "qid": "Q141496740",
+    "name": "Àlex Campos"
+   },
+   {
+    "qid": "Q124001408",
+    "name": "Òscar Gistau"
+   },
+   {
+    "qid": "Q160472",
+    "name": "Marc-André ter Stegen"
+   },
+   {
+    "qid": "Q56332606",
+    "name": "Ronald Araújo"
+   },
+   {
+    "qid": "Q114085673",
+    "name": "Marc Casadó"
+   },
+   {
+    "qid": "Q128214524",
+    "name": "Toni Fernández"
+   }
+  ]
+ },
+ "Q8687": {
+  "club": "Athletic Bilbao",
+  "players": [
+   {
+    "qid": "Q23908113",
+    "name": "Unai Simón"
+   },
+   {
+    "qid": "Q63368196",
+    "name": "Dani Vivian"
+   },
+   {
+    "qid": "Q100386793",
+    "name": "Aitor Paredes"
+   },
+   {
+    "qid": "Q20492429",
+    "name": "Yeray Álvarez"
+   },
+   {
+    "qid": "Q106694910",
+    "name": "Beñat Prados"
+   },
+   {
+    "qid": "Q18022026",
+    "name": "Álex Berenguer"
+   },
+   {
+    "qid": "Q66466886",
+    "name": "Oihan Sancet"
+   },
+   {
+    "qid": "Q18608497",
+    "name": "Iñaki Williams"
+   },
+   {
+    "qid": "Q104414736",
+    "name": "Nico Williams"
+   },
+   {
+    "qid": "Q22004701",
+    "name": "Gorka Guruzeta"
+   },
+   {
+    "qid": "Q64006699",
+    "name": "Jesús Areso"
+   },
+   {
+    "qid": "Q114271394",
+    "name": "Álex Padilla"
+   },
+   {
+    "qid": "Q3855340",
+    "name": "Aymeric Laporte"
+   },
+   {
+    "qid": "Q107297831",
+    "name": "Hugo Rincón"
+   },
+   {
+    "qid": "Q3751255",
+    "name": "Iñigo Ruiz de Galarreta"
+   },
+   {
+    "qid": "Q4118260",
+    "name": "Yuri Berchiche"
+   },
+   {
+    "qid": "Q123698330",
+    "name": "Mikel Jauregizar"
+   },
+   {
+    "qid": "Q114628070",
+    "name": "Alejandro Rego"
+   },
+   {
+    "qid": "Q123439972",
+    "name": "Maroan Sannadi"
+   },
+   {
+    "qid": "Q106644525",
+    "name": "Nico Serrano"
+   },
+   {
+    "qid": "Q60050053",
+    "name": "Robert Navarro"
+   },
+   {
+    "qid": "Q112159292",
+    "name": "Beñat Gerenabarrena"
+   },
+   {
+    "qid": "Q113688253",
+    "name": "Álvaro Djaló"
+   },
+   {
+    "qid": "Q123825008",
+    "name": "Peio Canales"
+   },
+   {
+    "qid": "Q110395360",
+    "name": "Johaneko Louis-Jean"
+   },
+   {
+    "qid": "Q136481124",
+    "name": "Christian Imga"
+   },
+   {
+    "qid": "Q133968745",
+    "name": "Txus Vizcay"
+   },
+   {
+    "qid": null,
+    "name": "Aritz Conde"
+   },
+   {
+    "qid": "Q136718467",
+    "name": "Selton Sánchez"
+   },
+   {
+    "qid": "Q114627806",
+    "name": "Unai Egiluz"
+   },
+   {
+    "qid": null,
+    "name": "Mikel Santos"
+   },
+   {
+    "qid": "Q123738735",
+    "name": "Asier Hierro"
+   },
+   {
+    "qid": "Q133701998",
+    "name": "Iker Monreal"
+   },
+   {
+    "qid": null,
+    "name": "Beñat Larrea"
+   },
+   {
+    "qid": "Q124356417",
+    "name": "Adama Boiro"
+   },
+   {
+    "qid": "Q40958022",
+    "name": "Andoni Gorosabel"
+   },
+   {
+    "qid": "Q132462781",
+    "name": "Eder García"
+   },
+   {
+    "qid": "Q121364134",
+    "name": "Aingeru Olabarrieta"
+   },
+   {
+    "qid": "Q118724991",
+    "name": "Elijah Gift"
+   },
+   {
+    "qid": "Q114222057",
+    "name": "Ibai Sanz"
+   }
+  ]
+ },
+ "Q9616": {
+  "club": "Chelsea F.C.",
+  "players": [
+   {
+    "qid": "Q3275904",
+    "name": "Emiliano Martínez"
+   },
+   {
+    "qid": "Q123825412",
+    "name": "Marco Palestra"
+   },
+   {
+    "qid": "Q65029821",
+    "name": "Wesley Fofana"
+   },
+   {
+    "qid": "Q107542811",
+    "name": "Valentín Barco"
+   },
+   {
+    "qid": "Q60286976",
+    "name": "Maxence Lacroix"
+   },
+   {
+    "qid": "Q107766903",
+    "name": "Levi Colwill"
+   },
+   {
+    "qid": "Q30036972",
+    "name": "Pedro Neto"
+   },
+   {
+    "qid": "Q64005114",
+    "name": "João Pedro"
+   },
+   {
+    "qid": "Q99760796",
+    "name": "Cole Palmer"
+   },
+   {
+    "qid": "Q111627959",
+    "name": "Jamie Gittens"
+   },
+   {
+    "qid": "Q273715",
+    "name": "Jordan Henderson"
+   },
+   {
+    "qid": "Q61598452",
+    "name": "Morgan Rogers"
+   },
+   {
+    "qid": "Q188457",
+    "name": "Danny Welbeck"
+   },
+   {
+    "qid": "Q115059438",
+    "name": "Jorrel Hato"
+   },
+   {
+    "qid": "Q99352518",
+    "name": "Emmanuel Emegha"
+   },
+   {
+    "qid": "Q123499230",
+    "name": "Geovany Quenda"
+   },
+   {
+    "qid": "Q39076401",
+    "name": "Reece James"
+   },
+   {
+    "qid": "Q87715532",
+    "name": "Moisés Caicedo"
+   },
+   {
+    "qid": "Q78752401",
+    "name": "Malo Gusto"
+   },
+   {
+    "qid": "Q98970365",
+    "name": "Teddy Sharman-Lowe"
+   },
+   {
+    "qid": "Q96040600",
+    "name": "Pep Chavarría"
+   },
+   {
+    "qid": "Q123227962",
+    "name": "Aarón Anselmino"
+   },
+   {
+    "qid": "Q140775528",
+    "name": "Reggie Watson"
+   },
+   {
+    "qid": "Q136678208",
+    "name": "Mahdi Nicoll-Jazuli"
+   },
+   {
+    "qid": "Q123411792",
+    "name": "Josh Acheampong"
+   },
+   {
+    "qid": "Q141950721",
+    "name": "Olutayo Subuloye"
+   },
+   {
+    "qid": "Q113515002",
+    "name": "Mike Penders"
+   },
+   {
+    "qid": "Q115332579",
+    "name": "Estêvão"
+   },
+   {
+    "qid": "Q86218147",
+    "name": "Gabriel Slonina"
+   },
+   {
+    "qid": "Q108649714",
+    "name": "Roméo Lavia"
+   },
+   {
+    "qid": "Q123286149",
+    "name": "Ted Curd"
+   },
+   {
+    "qid": "Q108776426",
+    "name": "Filip Jörgensen"
+   },
+   {
+    "qid": null,
+    "name": "Max Merrick"
+   },
+   {
+    "qid": "Q56043276",
+    "name": "Robert Sánchez"
+   },
+   {
+    "qid": null,
+    "name": "Hudson Sands"
+   },
+   {
+    "qid": "Q133273246",
+    "name": "Genesis Antwi"
+   },
+   {
+    "qid": "Q57704058",
+    "name": "Benoît Badiashile"
+   },
+   {
+    "qid": "Q23887767",
+    "name": "Axel Disasi"
+   },
+   {
+    "qid": "Q108187024",
+    "name": "Mamadou Sarr"
+   },
+   {
+    "qid": "Q122978065",
+    "name": "Harrison Murray-Campbell"
+   },
+   {
+    "qid": "Q118854236",
+    "name": "Ishe Samuels-Smith"
+   },
+   {
+    "qid": "Q97158493",
+    "name": "Caleb Wiley"
+   },
+   {
+    "qid": null,
+    "name": "Kaiden Wilson"
+   },
+   {
+    "qid": "Q123002504",
+    "name": "Kiano Dyer"
+   },
+   {
+    "qid": "Q132129020",
+    "name": "Landon Emenalo"
+   },
+   {
+    "qid": "Q106091717",
+    "name": "Dário Essugo"
+   },
+   {
+    "qid": null,
+    "name": "Ollie Harrison"
+   },
+   {
+    "qid": "Q133443961",
+    "name": "Reggie Walsh"
+   },
+   {
+    "qid": "Q137370106",
+    "name": "Jesse Derry"
+   },
+   {
+    "qid": "Q111366053",
+    "name": "Alejandro Garnacho"
+   },
+   {
+    "qid": "Q136678018",
+    "name": "Ryan Kavuma-McQueen"
+   },
+   {
+    "qid": "Q114907868",
+    "name": "Shim Mheuka"
+   },
+   {
+    "qid": "Q58494476",
+    "name": "Mykhailo Mudryk"
+   },
+   {
+    "qid": "Q117076000",
+    "name": "Dujuan Richards"
+   },
+   {
+    "qid": "Q132861503",
+    "name": "Dastan Satpayev"
+   },
+   {
+    "qid": null,
+    "name": "Shaun Wade"
+   }
+  ]
+ },
+ "Q8682": {
+  "club": "Real Madrid CF",
+  "players": [
+   {
+    "qid": "Q73360",
+    "name": "Thibaut Courtois"
+   },
+   {
+    "qid": "Q122583363",
+    "name": "Raúl Asencio"
+   },
+   {
+    "qid": "Q29950055",
+    "name": "Éder Militão"
+   },
+   {
+    "qid": "Q112184628",
+    "name": "Dean Huijsen"
+   },
+   {
+    "qid": "Q66241169",
+    "name": "Jude Bellingham"
+   },
+   {
+    "qid": "Q62960177",
+    "name": "Eduardo Camavinga"
+   },
+   {
+    "qid": "Q28973866",
+    "name": "Vinícius Júnior"
+   },
+   {
+    "qid": "Q19509544",
+    "name": "Federico Valverde"
+   },
+   {
+    "qid": "Q110644260",
+    "name": "Endrick"
+   },
+   {
+    "qid": "Q21621995",
+    "name": "Kylian Mbappé"
+   },
+   {
+    "qid": "Q42728914",
+    "name": "Rodrygo"
+   },
+   {
+    "qid": "Q27569376",
+    "name": "Trent Alexander-Arnold"
+   },
+   {
+    "qid": "Q27342447",
+    "name": "Andriy Lunin"
+   },
+   {
+    "qid": "Q46951844",
+    "name": "Aurélien Tchouaméni"
+   },
+   {
+    "qid": "Q108159340",
+    "name": "Arda Güler"
+   },
+   {
+    "qid": "Q30301454",
+    "name": "Ibrahima Konaté"
+   },
+   {
+    "qid": "Q22082505",
+    "name": "Marc Cucurella"
+   },
+   {
+    "qid": "Q110001765",
+    "name": "Álvaro Carreras"
+   },
+   {
+    "qid": "Q124636010",
+    "name": "Carlos Espí"
+   },
+   {
+    "qid": "Q15521306",
+    "name": "Bernardo Silva"
+   },
+   {
+    "qid": "Q26973015",
+    "name": "Brahim Díaz"
+   },
+   {
+    "qid": "Q96755",
+    "name": "Antonio Rüdiger"
+   },
+   {
+    "qid": "Q23884186",
+    "name": "Ferland Mendy"
+   },
+   {
+    "qid": "Q19882816",
+    "name": "Denzel Dumfries"
+   },
+   {
+    "qid": "Q133698867",
+    "name": "Yan Diomande"
+   },
+   {
+    "qid": "Q135682148",
+    "name": "Thiago Pitarch"
+   },
+   {
+    "qid": "Q131005151",
+    "name": "Sergio Mestre"
+   },
+   {
+    "qid": "Q124684551",
+    "name": "Jesús Fortea"
+   },
+   {
+    "qid": "Q136396748",
+    "name": "Jorge Cestero"
+   },
+   {
+    "qid": "Q21069242",
+    "name": "Joan Martínez"
+   },
+   {
+    "qid": "Q139374678",
+    "name": "Javi Navarro"
+   },
+   {
+    "qid": null,
+    "name": "Diego Lacosta"
+   },
+   {
+    "qid": "Q132307825",
+    "name": "Mario Rivas"
+   },
+   {
+    "qid": "Q123527672",
+    "name": "Daniel Yáñez"
+   },
+   {
+    "qid": "Q140697773",
+    "name": "Alexis Ciria"
+   },
+   {
+    "qid": "Q140692650",
+    "name": "Gabri Valero"
+   },
+   {
+    "qid": "Q136025594",
+    "name": "Sergio Martínez"
+   },
+   {
+    "qid": "Q129265429",
+    "name": "Illia Voloshyn"
+   },
+   {
+    "qid": "Q123289726",
+    "name": "Franco Mastantuono"
+   }
+  ]
+ },
+ "Q5794": {
+  "club": "Everton F.C.",
+  "players": [
+   {
+    "qid": "Q13014035",
+    "name": "Jordan Pickford"
+   },
+   {
+    "qid": "Q18614641",
+    "name": "Ainsley Maitland-Niles"
+   },
+   {
+    "qid": "Q70780349",
+    "name": "Jarrad Branthwaite"
+   },
+   {
+    "qid": "Q80712",
+    "name": "Michael Keane"
+   },
+   {
+    "qid": "Q6144020",
+    "name": "James Tarkowski"
+   },
+   {
+    "qid": "Q83632882",
+    "name": "Kiernan Dewsbury-Hall"
+   },
+   {
+    "qid": "Q16056053",
+    "name": "Jack Grealish"
+   },
+   {
+    "qid": "Q116860945",
+    "name": "Thierno Barry"
+   },
+   {
+    "qid": "Q59913688",
+    "name": "Mark Travers"
+   },
+   {
+    "qid": "Q110565461",
+    "name": "Jake O'Brien"
+   },
+   {
+    "qid": "Q37875995",
+    "name": "Vitalii Mykolenko"
+   },
+   {
+    "qid": "Q123002942",
+    "name": "Tyrique George"
+   },
+   {
+    "qid": "Q115973966",
+    "name": "Tyler Dibling"
+   },
+   {
+    "qid": "Q66108160",
+    "name": "Brennan Johnson"
+   },
+   {
+    "qid": "Q5109980",
+    "name": "Christian Nørgaard"
+   },
+   {
+    "qid": "Q88130791",
+    "name": "Charly Alcaraz"
+   },
+   {
+    "qid": "Q104764328",
+    "name": "Hayden Hackney"
+   },
+   {
+    "qid": "Q27139397",
+    "name": "Tom King"
+   },
+   {
+    "qid": "Q99752352",
+    "name": "Merlin Röhl"
+   },
+   {
+    "qid": "Q61908191",
+    "name": "James Garner"
+   },
+   {
+    "qid": "Q129702132",
+    "name": "Harrison Armstrong"
+   },
+   {
+    "qid": "Q117288501",
+    "name": "Adam Aznou"
+   }
+  ]
+ },
+ "Q10512": {
+  "club": "Elche CF",
+  "players": [
+   {
+    "qid": "Q6006605",
+    "name": "Matías Dituro"
+   },
+   {
+    "qid": "Q123701208",
+    "name": "Buba Sangaré"
+   },
+   {
+    "qid": "Q116213056",
+    "name": "Roy Revivo"
+   },
+   {
+    "qid": "Q44079594",
+    "name": "Bambo Diaby"
+   },
+   {
+    "qid": "Q113027711",
+    "name": "Federico Redondo"
+   },
+   {
+    "qid": "Q3077818",
+    "name": "Pedro Bigas"
+   },
+   {
+    "qid": "Q124042029",
+    "name": "Yago Santiago"
+   },
+   {
+    "qid": "Q112264609",
+    "name": "Marc Aguado"
+   },
+   {
+    "qid": "Q16554916",
+    "name": "Ezequiel Ponce"
+   },
+   {
+    "qid": "Q113028093",
+    "name": "Facundo Buonanotte"
+   },
+   {
+    "qid": "Q80968148",
+    "name": "Germán Valera"
+   },
+   {
+    "qid": "Q55640545",
+    "name": "Gonzalo Villar"
+   },
+   {
+    "qid": "Q117052841",
+    "name": "Alejandro Iturbe"
+   },
+   {
+    "qid": "Q85760768",
+    "name": "Fer Niño"
+   },
+   {
+    "qid": "Q71734964",
+    "name": "Kevin Lomónaco"
+   },
+   {
+    "qid": "Q106475413",
+    "name": "Martim Neto"
+   },
+   {
+    "qid": "Q20925473",
+    "name": "Josan"
+   },
+   {
+    "qid": "Q15081905",
+    "name": "Thomas Lemar"
+   },
+   {
+    "qid": "Q56761319",
+    "name": "Grady Diangana"
+   },
+   {
+    "qid": "Q37518060",
+    "name": "Tete Morente"
+   },
+   {
+    "qid": "Q115476753",
+    "name": "Lucas Cepeda"
+   },
+   {
+    "qid": "Q109282703",
+    "name": "Rubén Sánchez"
+   },
+   {
+    "qid": "Q30345046",
+    "name": "Víctor Chust"
+   },
+   {
+    "qid": "Q114003471",
+    "name": "Abiel Osorio"
+   },
+   {
+    "qid": "Q129333957",
+    "name": "Matía Barzić"
+   },
+   {
+    "qid": "Q133780065",
+    "name": "Ali Houary"
+   },
+   {
+    "qid": "Q123349896",
+    "name": "Adam Boayar"
+   },
+   {
+    "qid": "Q139073564",
+    "name": "Javi Morcillo"
+   },
+   {
+    "qid": "Q141124417",
+    "name": "Álvaro Padilla"
+   },
+   {
+    "qid": null,
+    "name": "Juan Piera"
+   },
+   {
+    "qid": null,
+    "name": "Alejandro Mínguez"
+   },
+   {
+    "qid": "Q19360297",
+    "name": "Axel Werner"
+   },
+   {
+    "qid": "Q104383796",
+    "name": "John Chetauya"
+   },
+   {
+    "qid": null,
+    "name": "Pablo Felipe"
+   },
+   {
+    "qid": null,
+    "name": "Nordin Al Lal"
+   },
+   {
+    "qid": "Q138566591",
+    "name": "Tiziano Perrotta"
+   },
+   {
+    "qid": "Q141124414",
+    "name": "Umaru Konare"
+   }
+  ]
+ },
+ "Q12236": {
+  "club": "Racing de Santander",
+  "players": [
+   {
+    "qid": "Q134385752",
+    "name": "Simon Eriksson"
+   },
+   {
+    "qid": "Q111819079",
+    "name": "Álvaro Mantilla"
+   },
+   {
+    "qid": "Q27107030",
+    "name": "Aarón Martín"
+   },
+   {
+    "qid": "Q83685262",
+    "name": "Manu Hernando"
+   },
+   {
+    "qid": "Q58100368",
+    "name": "Pablo Ramón"
+   },
+   {
+    "qid": "Q111765559",
+    "name": "Íñigo Sainz-Maza"
+   },
+   {
+    "qid": "Q110192429",
+    "name": "Giorgi Guliashvili"
+   },
+   {
+    "qid": "Q26704452",
+    "name": "André Almeida"
+   },
+   {
+    "qid": "Q111756912",
+    "name": "Juan Carlos Arana"
+   },
+   {
+    "qid": "Q54656757",
+    "name": "Iñigo Vicente"
+   },
+   {
+    "qid": "Q56599951",
+    "name": "Andrés Martín"
+   },
+   {
+    "qid": "Q20492762",
+    "name": "Asier Villalibre"
+   },
+   {
+    "qid": "Q106637226",
+    "name": "Julen Agirrezabala"
+   },
+   {
+    "qid": "Q123312727",
+    "name": "Maguette Gueye"
+   },
+   {
+    "qid": "Q131905115",
+    "name": "Pablo García"
+   },
+   {
+    "qid": "Q114060630",
+    "name": "Facundo González"
+   },
+   {
+    "qid": "Q131538274",
+    "name": "Jorge Salinas"
+   },
+   {
+    "qid": "Q113997693",
+    "name": "Matteo Prati"
+   },
+   {
+    "qid": "Q139666472",
+    "name": "Iker Luque"
+   },
+   {
+    "qid": "Q19422",
+    "name": "Sergio Canales"
+   },
+   {
+    "qid": "Q130301496",
+    "name": "Yassir Zabiri"
+   },
+   {
+    "qid": "Q134697354",
+    "name": "Pedro Felipe"
+   },
+   {
+    "qid": "Q60667184",
+    "name": "Iván Martín"
+   },
+   {
+    "qid": "Q111308976",
+    "name": "Jeanuël Belocian"
+   },
+   {
+    "qid": null,
+    "name": "Álvaro Fernández"
+   },
+   {
+    "qid": null,
+    "name": "Héctor Mejía"
+   },
+   {
+    "qid": "Q142345912",
+    "name": "Andrés Vallecillo"
+   },
+   {
+    "qid": null,
+    "name": "Carlos Sánchez"
+   },
+   {
+    "qid": "Q137701368",
+    "name": "Laro Gómez"
+   },
+   {
+    "qid": null,
+    "name": "Jorge Castellanos"
+   },
+   {
+    "qid": "Q142351504",
+    "name": "Hugo Pérez"
+   },
+   {
+    "qid": null,
+    "name": "Gaby Jiménez"
+   },
+   {
+    "qid": null,
+    "name": "Mario Solórzano"
+   },
+   {
+    "qid": "Q115386150",
+    "name": "Junior Bita"
+   },
+   {
+    "qid": null,
+    "name": "Alejandro Laso"
+   },
+   {
+    "qid": "Q21772559",
+    "name": "Jokin Ezkieta"
+   },
+   {
+    "qid": "Q107035595",
+    "name": "Aritz Aldasoro"
+   },
+   {
+    "qid": "Q131605933",
+    "name": "Diego Díaz"
+   }
+  ]
+ },
+ "Q12297": {
+  "club": "Villarreal CF",
+  "players": [
+   {
+    "qid": "Q102410529",
+    "name": "Luiz Júnior"
+   },
+   {
+    "qid": "Q110184199",
+    "name": "Logan Costa"
+   },
+   {
+    "qid": "Q111604014",
+    "name": "Alex Freeman"
+   },
+   {
+    "qid": "Q137925729",
+    "name": "Alassane Diatta"
+   },
+   {
+    "qid": "Q123644021",
+    "name": "Pau Navarro"
+   },
+   {
+    "qid": "Q5550103",
+    "name": "Gerard Moreno"
+   },
+   {
+    "qid": "Q29841260",
+    "name": "Juan Foyth"
+   },
+   {
+    "qid": "Q78541955",
+    "name": "Georges Mikautadze"
+   },
+   {
+    "qid": "Q108108918",
+    "name": "Alberto Moleiro"
+   },
+   {
+    "qid": "Q100300095",
+    "name": "Ilias Akhomach"
+   },
+   {
+    "qid": "Q116700351",
+    "name": "Renato Veiga"
+   },
+   {
+    "qid": "Q124478799",
+    "name": "Rubén Gómez"
+   },
+   {
+    "qid": "Q26743343",
+    "name": "Santi Comesaña"
+   },
+   {
+    "qid": "Q116863669",
+    "name": "Santiago Mouriño"
+   },
+   {
+    "qid": "Q137690915",
+    "name": "Carlos Maciá"
+   },
+   {
+    "qid": "Q62016194",
+    "name": "Tajon Buchanan"
+   },
+   {
+    "qid": "Q45935395",
+    "name": "Pape Gueye"
+   },
+   {
+    "qid": "Q20641306",
+    "name": "Nicolas Pépé"
+   },
+   {
+    "qid": "Q113653321",
+    "name": "Carlos Romero"
+   },
+   {
+    "qid": "Q113564288",
+    "name": "Tani Oluwaseyi"
+   },
+   {
+    "qid": "Q15427728",
+    "name": "Ayoze Pérez"
+   },
+   {
+    "qid": "Q64747242",
+    "name": "Sergi Cardona"
+   },
+   {
+    "qid": "Q116908746",
+    "name": "Nathan Saliba"
+   },
+   {
+    "qid": "Q357507",
+    "name": "Péter Gulácsi"
+   },
+   {
+    "qid": "Q141727683",
+    "name": "Nizar El Jmili"
+   },
+   {
+    "qid": null,
+    "name": "Joselillo Gaitán"
+   },
+   {
+    "qid": null,
+    "name": "Albert García"
+   },
+   {
+    "qid": "Q134530769",
+    "name": "Cheikh Thiam"
+   },
+   {
+    "qid": null,
+    "name": "César Bonafé"
+   },
+   {
+    "qid": null,
+    "name": "Mauro Roca"
+   },
+   {
+    "qid": null,
+    "name": "Sergio Barrera"
+   },
+   {
+    "qid": "Q76460067",
+    "name": "Arnau Tenas"
+   },
+   {
+    "qid": "Q99508995",
+    "name": "Diego Conde"
+   },
+   {
+    "qid": "Q137925776",
+    "name": "Dani Budesca"
+   },
+   {
+    "qid": "Q140460486",
+    "name": "Jean Ives Valou"
+   },
+   {
+    "qid": "Q116821409",
+    "name": "Willy Kambwala"
+   },
+   {
+    "qid": "Q118903035",
+    "name": "Dani Requena"
+   },
+   {
+    "qid": "Q125271014",
+    "name": "Thiago Fernández"
+   },
+   {
+    "qid": "Q137950025",
+    "name": "Hugo López"
+   }
+  ]
+ },
+ "Q18656": {
+  "club": "Manchester United F.C.",
+  "players": [
+   {
+    "qid": "Q98100512",
+    "name": "Senne Lammens"
+   },
+   {
+    "qid": "Q26255506",
+    "name": "Diogo Dalot"
+   },
+   {
+    "qid": "Q26266244",
+    "name": "Noussair Mazraoui"
+   },
+   {
+    "qid": "Q26259982",
+    "name": "Matthijs de Ligt"
+   },
+   {
+    "qid": "Q165772",
+    "name": "Harry Maguire"
+   },
+   {
+    "qid": "Q30881092",
+    "name": "Lisandro Martínez"
+   },
+   {
+    "qid": "Q38000669",
+    "name": "Mason Mount"
+   },
+   {
+    "qid": "Q4979316",
+    "name": "Bruno Fernandes"
+   },
+   {
+    "qid": "Q22951255",
+    "name": "Marcus Rashford"
+   },
+   {
+    "qid": "Q35831063",
+    "name": "Matheus Cunha"
+   },
+   {
+    "qid": "Q65675442",
+    "name": "Joshua Zirkzee"
+   },
+   {
+    "qid": "Q1730695",
+    "name": "Karl Darlow"
+   },
+   {
+    "qid": "Q121903982",
+    "name": "Patrick Dorgu"
+   },
+   {
+    "qid": "Q112039295",
+    "name": "Leny Yoro"
+   },
+   {
+    "qid": "Q72603655",
+    "name": "Amad Diallo"
+   },
+   {
+    "qid": "Q106171073",
+    "name": "Andrey Santos"
+   },
+   {
+    "qid": "Q14327453",
+    "name": "Youri Tielemans"
+   },
+   {
+    "qid": "Q49561427",
+    "name": "Bryan Mbeumo"
+   },
+   {
+    "qid": "Q113472432",
+    "name": "Carlos Baleba"
+   },
+   {
+    "qid": "Q357912",
+    "name": "Tom Heaton"
+   },
+   {
+    "qid": "Q93563",
+    "name": "Luke Shaw"
+   },
+   {
+    "qid": "Q27960175",
+    "name": "Manuel Ugarte"
+   },
+   {
+    "qid": "Q130319703",
+    "name": "Ayden Heaven"
+   },
+   {
+    "qid": "Q65950315",
+    "name": "Benjamin Šeško"
+   },
+   {
+    "qid": "Q117207006",
+    "name": "Shea Lacey"
+   },
+   {
+    "qid": "Q114703020",
+    "name": "Kobbie Mainoo"
+   },
+   {
+    "qid": "Q129631946",
+    "name": "Jack Fletcher"
+   },
+   {
+    "qid": "Q137384640",
+    "name": "Tyler Fletcher"
+   },
+   {
+    "qid": "Q119971486",
+    "name": "Harry Amass"
+   },
+   {
+    "qid": "Q134080600",
+    "name": "Dermot Mee"
+   },
+   {
+    "qid": "Q19116103",
+    "name": "André Onana"
+   },
+   {
+    "qid": "Q57415806",
+    "name": "Altay Bayındır"
+   },
+   {
+    "qid": "Q142063304",
+    "name": "Dan Armer"
+   },
+   {
+    "qid": "Q131385100",
+    "name": "Bendito Mantato"
+   },
+   {
+    "qid": "Q123485961",
+    "name": "Chido Obi"
+   },
+   {
+    "qid": "Q125585047",
+    "name": "Ethan Wheatley"
+   },
+   {
+    "qid": "Q122835167",
+    "name": "Dan Gore"
+   }
+  ]
+ },
+ "Q8701": {
+  "club": "Atlético Madrid",
+  "players": [
+   {
+    "qid": "Q5951550",
+    "name": "Juan Musso"
+   },
+   {
+    "qid": "Q106778770",
+    "name": "Obed Vargas"
+   },
+   {
+    "qid": "Q122910207",
+    "name": "Rodrigo Mendoza"
+   },
+   {
+    "qid": "Q72219351",
+    "name": "Johnny Cardoso"
+   },
+   {
+    "qid": "Q276091",
+    "name": "Koke"
+   },
+   {
+    "qid": "Q16174734",
+    "name": "Lee Kang-in"
+   },
+   {
+    "qid": "Q114924158",
+    "name": "Pablo Barrios"
+   },
+   {
+    "qid": "Q13784739",
+    "name": "Alexander Sørloth"
+   },
+   {
+    "qid": "Q97404267",
+    "name": "Álex Baena"
+   },
+   {
+    "qid": "Q21484766",
+    "name": "Ademola Lookman"
+   },
+   {
+    "qid": "Q2058682",
+    "name": "Jan Oblak"
+   },
+   {
+    "qid": "Q21130285",
+    "name": "Marcos Llorente"
+   },
+   {
+    "qid": "Q56085180",
+    "name": "Jonathan David"
+   },
+   {
+    "qid": "Q116849701",
+    "name": "Arnau Ortiz"
+   },
+   {
+    "qid": "Q23771427",
+    "name": "Dávid Hancko"
+   },
+   {
+    "qid": "Q110220404",
+    "name": "Marc Pubill"
+   },
+   {
+    "qid": "Q59381180",
+    "name": "Julián Alvarez"
+   },
+   {
+    "qid": "Q111672750",
+    "name": "Giuliano Simeone"
+   },
+   {
+    "qid": "Q28058687",
+    "name": "Cristian Romero"
+   },
+   {
+    "qid": "Q921324",
+    "name": "Alejandro Grimaldo"
+   },
+   {
+    "qid": "Q55761514",
+    "name": "Morten Hjulmand"
+   },
+   {
+    "qid": "Q27469970",
+    "name": "Robin Le Normand"
+   },
+   {
+    "qid": "Q134954030",
+    "name": "Salvi Esquivel"
+   },
+   {
+    "qid": "Q139785191",
+    "name": "Dani Martínez"
+   },
+   {
+    "qid": "Q139694153",
+    "name": "Romeo Hueso"
+   },
+   {
+    "qid": "Q139892525",
+    "name": "Jorge Domínguez"
+   },
+   {
+    "qid": "Q139666569",
+    "name": "Miguel Cubo"
+   },
+   {
+    "qid": "Q130971172",
+    "name": "Javi Gil"
+   },
+   {
+    "qid": null,
+    "name": "Jorge Castillo"
+   },
+   {
+    "qid": "Q64733000",
+    "name": "Horațiu Moldovan"
+   },
+   {
+    "qid": "Q13634114",
+    "name": "José María Giménez"
+   },
+   {
+    "qid": "Q16236859",
+    "name": "Clément Lenglet"
+   },
+   {
+    "qid": "Q15081905",
+    "name": "Thomas Lemar"
+   },
+   {
+    "qid": "Q109654631",
+    "name": "Carlos Martín"
+   }
+  ]
+ },
+ "Q8723": {
+  "club": "Real Betis",
+  "players": [
+   {
+    "qid": "Q71333269",
+    "name": "Álvaro Valles"
+   },
+   {
+    "qid": "Q14947422",
+    "name": "Héctor Bellerín"
+   },
+   {
+    "qid": "Q13382434",
+    "name": "Diego Llorente"
+   },
+   {
+    "qid": "Q99738875",
+    "name": "Natan"
+   },
+   {
+    "qid": "Q310625",
+    "name": "Marc Bartra"
+   },
+   {
+    "qid": "Q111070073",
+    "name": "Facundo Bernal"
+   },
+   {
+    "qid": "Q59205608",
+    "name": "Antony"
+   },
+   {
+    "qid": "Q21027331",
+    "name": "Pablo Fornals"
+   },
+   {
+    "qid": "Q27037962",
+    "name": "Cucho Hernández"
+   },
+   {
+    "qid": "Q109327842",
+    "name": "Abde Ezzalzouli"
+   },
+   {
+    "qid": "Q98872225",
+    "name": "Fran García"
+   },
+   {
+    "qid": "Q131905954",
+    "name": "Ángel Ortiz"
+   },
+   {
+    "qid": "Q99508995",
+    "name": "Diego Conde"
+   },
+   {
+    "qid": "Q66499365",
+    "name": "Iker Losada"
+   },
+   {
+    "qid": "Q98092491",
+    "name": "Álvaro Fidalgo"
+   },
+   {
+    "qid": "Q111914282",
+    "name": "Valentín Gómez"
+   },
+   {
+    "qid": "Q67085348",
+    "name": "Rodrigo Riquelme"
+   },
+   {
+    "qid": "Q113330923",
+    "name": "Nelson Deossa"
+   },
+   {
+    "qid": "Q67243168",
+    "name": "Troy Parrott"
+   },
+   {
+    "qid": "Q20743436",
+    "name": "Giovanni Lo Celso"
+   },
+   {
+    "qid": "Q26708753",
+    "name": "Marc Roca"
+   },
+   {
+    "qid": "Q80892",
+    "name": "Isco"
+   },
+   {
+    "qid": "Q48568974",
+    "name": "Junior Firpo"
+   },
+   {
+    "qid": "Q46748781",
+    "name": "Aitor Ruibal"
+   },
+   {
+    "qid": "Q16972254",
+    "name": "Dani Ceballos"
+   },
+   {
+    "qid": "Q138993965",
+    "name": "José Antonio Morante"
+   },
+   {
+    "qid": null,
+    "name": "Rodrigo Marina"
+   },
+   {
+    "qid": null,
+    "name": "Yan Zhuravskyi"
+   },
+   {
+    "qid": null,
+    "name": "Manu González"
+   },
+   {
+    "qid": null,
+    "name": "Rica Fúnez"
+   },
+   {
+    "qid": null,
+    "name": "Borja Alonso"
+   },
+   {
+    "qid": null,
+    "name": "Álvaro de Pablo"
+   },
+   {
+    "qid": "Q138451732",
+    "name": "Iván Corralejo"
+   },
+   {
+    "qid": null,
+    "name": "Alejandro Postigo"
+   },
+   {
+    "qid": "Q124295635",
+    "name": "Gonzalo Petit"
+   }
+  ]
+ },
+ "Q8749": {
+  "club": "RC Celta de Vigo",
+  "players": [
+   {
+    "qid": "Q57415806",
+    "name": "Altay Bayındır"
+   },
+   {
+    "qid": "Q16633442",
+    "name": "Carl Starfelt"
+   },
+   {
+    "qid": "Q442838",
+    "name": "Marcos Alonso"
+   },
+   {
+    "qid": "Q133310422",
+    "name": "Abdoulaye Faye"
+   },
+   {
+    "qid": "Q100529585",
+    "name": "Sergio Carreira"
+   },
+   {
+    "qid": "Q65205090",
+    "name": "Ilaix Moriba"
+   },
+   {
+    "qid": "Q18719485",
+    "name": "Borja Iglesias"
+   },
+   {
+    "qid": "Q124377511",
+    "name": "Miguel Román"
+   },
+   {
+    "qid": "Q110070377",
+    "name": "Ferran Jutglà"
+   },
+   {
+    "qid": "Q26380",
+    "name": "Iago Aspas"
+   },
+   {
+    "qid": "Q114906705",
+    "name": "Pablo Durán"
+   },
+   {
+    "qid": "Q26857965",
+    "name": "Ionuț Radu"
+   },
+   {
+    "qid": "Q20100549",
+    "name": "Aleix Febas"
+   },
+   {
+    "qid": "Q106878319",
+    "name": "Álvaro Núñez"
+   },
+   {
+    "qid": "Q121610335",
+    "name": "Hugo González"
+   },
+   {
+    "qid": "Q116872162",
+    "name": "Javi Rueda"
+   },
+   {
+    "qid": "Q126143747",
+    "name": "Yoel Lago"
+   },
+   {
+    "qid": "Q107485012",
+    "name": "Williot Swedberg"
+   },
+   {
+    "qid": "Q123352800",
+    "name": "Javi Rodríguez"
+   },
+   {
+    "qid": "Q58011140",
+    "name": "Sebastián Cáceres"
+   },
+   {
+    "qid": "Q27662868",
+    "name": "Javi Galán"
+   },
+   {
+    "qid": "Q109250855",
+    "name": "Hugo Álvarez"
+   },
+   {
+    "qid": "Q99485151",
+    "name": "Couhaib Driouech"
+   },
+   {
+    "qid": "Q29943739",
+    "name": "Iván Villar"
+   },
+   {
+    "qid": "Q113574233",
+    "name": "Jones El-Abdellaoui"
+   },
+   {
+    "qid": "Q132727479",
+    "name": "Coke Carrillo"
+   },
+   {
+    "qid": "Q141070297",
+    "name": "Quique Ribes"
+   },
+   {
+    "qid": "Q135900851",
+    "name": "Andrés Antañón"
+   },
+   {
+    "qid": "Q135889574",
+    "name": "Hugo Burcio"
+   },
+   {
+    "qid": "Q135899779",
+    "name": "Ángel Arcos"
+   },
+   {
+    "qid": "Q135957626",
+    "name": "Germain Milla"
+   },
+   {
+    "qid": "Q141271456",
+    "name": "Vlad"
+   },
+   {
+    "qid": null,
+    "name": "Marcos González"
+   },
+   {
+    "qid": "Q106774599",
+    "name": "Carlos Domínguez"
+   },
+   {
+    "qid": "Q37506695",
+    "name": "Unai Núñez"
+   },
+   {
+    "qid": "Q78515852",
+    "name": "Manu Sánchez"
+   },
+   {
+    "qid": "Q114060576",
+    "name": "Carlos Dotor"
+   },
+   {
+    "qid": "Q123282091",
+    "name": "Damián Rodríguez"
+   },
+   {
+    "qid": "Q106867353",
+    "name": "Hugo Sotelo"
+   }
+  ]
+ },
+ "Q8780": {
+  "club": "RCD Espanyol",
+  "players": [
+   {
+    "qid": "Q131319730",
+    "name": "Ángel Fortuño"
+   },
+   {
+    "qid": "Q40958022",
+    "name": "Andoni Gorosabel"
+   },
+   {
+    "qid": "Q113572844",
+    "name": "Quilindschy Hartman"
+   },
+   {
+    "qid": "Q99514820",
+    "name": "Urko González de Zárate"
+   },
+   {
+    "qid": "Q107633850",
+    "name": "Clemens Riedel"
+   },
+   {
+    "qid": "Q2299030",
+    "name": "Leandro Cabrera"
+   },
+   {
+    "qid": "Q56198582",
+    "name": "Javi Puado"
+   },
+   {
+    "qid": "Q29855603",
+    "name": "Edu Expósito"
+   },
+   {
+    "qid": "Q108120357",
+    "name": "Roberto Fernández"
+   },
+   {
+    "qid": "Q52192222",
+    "name": "Pol Lozano"
+   },
+   {
+    "qid": "Q19664487",
+    "name": "Pere Milla"
+   },
+   {
+    "qid": "Q4162928",
+    "name": "Marko Dmitrović"
+   },
+   {
+    "qid": "Q37506695",
+    "name": "Unai Nuñez"
+   },
+   {
+    "qid": "Q109853508",
+    "name": "Bryan Zaragoza"
+   },
+   {
+    "qid": "Q94685046",
+    "name": "Vanja Drkušić"
+   },
+   {
+    "qid": "Q99675666",
+    "name": "Jofre Carreras"
+   },
+   {
+    "qid": "Q135089855",
+    "name": "Marcos Fernández"
+   },
+   {
+    "qid": "Q1748315",
+    "name": "Kike García"
+   },
+   {
+    "qid": "Q120681423",
+    "name": "Gabriel Moscardo"
+   },
+   {
+    "qid": "Q134285398",
+    "name": "Roger Hinojo"
+   },
+   {
+    "qid": "Q118136957",
+    "name": "Álex Calatrava"
+   },
+   {
+    "qid": "Q106368588",
+    "name": "Omar El Hilali"
+   },
+   {
+    "qid": "Q98754851",
+    "name": "Tyrhys Dolan"
+   },
+   {
+    "qid": "Q125930120",
+    "name": "Rafel Bauzà"
+   },
+   {
+    "qid": "Q130235399",
+    "name": "Javi Hernández"
+   },
+   {
+    "qid": null,
+    "name": "Adama Timera"
+   },
+   {
+    "qid": null,
+    "name": "Victor Mullerat"
+   },
+   {
+    "qid": null,
+    "name": "Llorenç Serred"
+   },
+   {
+    "qid": "Q141506543",
+    "name": "José Ángel López"
+   },
+   {
+    "qid": "Q141990130",
+    "name": "Jan Peries"
+   },
+   {
+    "qid": null,
+    "name": "Makar Kotovshchikov"
+   },
+   {
+    "qid": "Q141990492",
+    "name": "Alejandro Santiago"
+   },
+   {
+    "qid": "Q104889354",
+    "name": "José Salinas"
+   },
+   {
+    "qid": "Q64748380",
+    "name": "José Gragera"
+   },
+   {
+    "qid": "Q122426118",
+    "name": "Antoniu Roca"
+   },
+   {
+    "qid": "Q123699497",
+    "name": "Omar Sadik"
+   },
+   {
+    "qid": "Q222815",
+    "name": "Daniel Jarque"
+   }
+  ]
+ },
+ "Q8806": {
+  "club": "Getafe CF",
+  "players": [
+   {
+    "qid": "Q123335821",
+    "name": "Jiří Letáček"
+   },
+   {
+    "qid": "Q3467456",
+    "name": "Dakonam Djené"
+   },
+   {
+    "qid": "Q135206724",
+    "name": "Davinchi"
+   },
+   {
+    "qid": "Q106860450",
+    "name": "Saba Sazonov"
+   },
+   {
+    "qid": "Q56600183",
+    "name": "Abdel Abqar"
+   },
+   {
+    "qid": "Q115152735",
+    "name": "Mario Martín"
+   },
+   {
+    "qid": "Q649788",
+    "name": "Juanmi"
+   },
+   {
+    "qid": "Q644989",
+    "name": "Nemanja Gudelj"
+   },
+   {
+    "qid": "Q18649709",
+    "name": "Borja Mayoral"
+   },
+   {
+    "qid": "Q108198513",
+    "name": "Martín Satriano"
+   },
+   {
+    "qid": "Q101156112",
+    "name": "Ramon Terrats"
+   },
+   {
+    "qid": "Q22166596",
+    "name": "David Soria"
+   },
+   {
+    "qid": "Q127452",
+    "name": "Dani Carvajal"
+   },
+   {
+    "qid": "Q116790173",
+    "name": "Sebastián Boselli"
+   },
+   {
+    "qid": "Q101073910",
+    "name": "Francho Serrano"
+   },
+   {
+    "qid": "Q2269948",
+    "name": "Kiko Femenía"
+   },
+   {
+    "qid": "Q125131571",
+    "name": "Christantus Uche"
+   },
+   {
+    "qid": "Q14637461",
+    "name": "Enes Ünal"
+   },
+   {
+    "qid": "Q101420267",
+    "name": "Iván Azón"
+   },
+   {
+    "qid": "Q116265572",
+    "name": "Andrés García"
+   },
+   {
+    "qid": "Q5932872",
+    "name": "Johan Mojica"
+   },
+   {
+    "qid": "Q26838752",
+    "name": "Orel Mangala"
+   },
+   {
+    "qid": "Q92550871",
+    "name": "Zaid Romero"
+   },
+   {
+    "qid": "Q140460486",
+    "name": "Jean Ives Valou"
+   },
+   {
+    "qid": null,
+    "name": "Ebrahima Drammeh"
+   },
+   {
+    "qid": "Q125661552",
+    "name": "Alberto Risco"
+   },
+   {
+    "qid": null,
+    "name": "Curro Burgos"
+   },
+   {
+    "qid": "Q131227404",
+    "name": "Óscar López"
+   },
+   {
+    "qid": null,
+    "name": "Moha Hamdoune"
+   },
+   {
+    "qid": "Q137823222",
+    "name": "Joselu Pérez"
+   },
+   {
+    "qid": null,
+    "name": "Moha Achraf"
+   },
+   {
+    "qid": null,
+    "name": "Jesús Martínez"
+   },
+   {
+    "qid": null,
+    "name": "Diego Ferrer"
+   },
+   {
+    "qid": null,
+    "name": "Ibrahima Danfakha"
+   },
+   {
+    "qid": null,
+    "name": "Sebas Salazar"
+   },
+   {
+    "qid": null,
+    "name": "Vladyslav Kysil"
+   },
+   {
+    "qid": null,
+    "name": "Mady Macalou"
+   },
+   {
+    "qid": null,
+    "name": "Bafode Gassama"
+   },
+   {
+    "qid": null,
+    "name": "Marcos Pachón"
+   },
+   {
+    "qid": "Q121767983",
+    "name": "Gorka Rivera"
+   },
+   {
+    "qid": "Q28962314",
+    "name": "Yvan Neyou"
+   },
+   {
+    "qid": "Q117006176",
+    "name": "Álex Sancris"
+   },
+   {
+    "qid": "Q125675753",
+    "name": "Yassin Tallal"
+   }
+  ]
+ },
+ "Q8823": {
+  "club": "Levante UD",
+  "players": [
+   {
+    "qid": "Q121301385",
+    "name": "Pablo Campos"
+   },
+   {
+    "qid": "Q2876432",
+    "name": "Aïssa Mandi"
+   },
+   {
+    "qid": "Q135583601",
+    "name": "Ifeanyi Ndukwe"
+   },
+   {
+    "qid": "Q59915026",
+    "name": "Adrián Dela"
+   },
+   {
+    "qid": "Q106867353",
+    "name": "Hugo Sotelo"
+   },
+   {
+    "qid": "Q118903035",
+    "name": "Dani Requena"
+   },
+   {
+    "qid": "Q42379487",
+    "name": "Roger Brugué"
+   },
+   {
+    "qid": "Q107035459",
+    "name": "Jon Ander Olasagasti"
+   },
+   {
+    "qid": "Q108112656",
+    "name": "Iván Romero"
+   },
+   {
+    "qid": "Q110157458",
+    "name": "Petar Ratkov"
+   },
+   {
+    "qid": "Q131301989",
+    "name": "Yanis Musuayi"
+   },
+   {
+    "qid": "Q1587689",
+    "name": "Mathew Ryan"
+   },
+   {
+    "qid": "Q125564706",
+    "name": "Jorge Cabello"
+   },
+   {
+    "qid": "Q131308358",
+    "name": "Axel Tape"
+   },
+   {
+    "qid": "Q56604038",
+    "name": "Víctor García"
+   },
+   {
+    "qid": "Q111154845",
+    "name": "Enzo Bardeli"
+   },
+   {
+    "qid": "Q105083031",
+    "name": "Oriol Rey"
+   },
+   {
+    "qid": "Q124432224",
+    "name": "Karl Etta Eyong"
+   },
+   {
+    "qid": "Q3177357",
+    "name": "Jeremy Toljan"
+   },
+   {
+    "qid": "Q78515852",
+    "name": "Manu Sánchez"
+   },
+   {
+    "qid": "Q125271014",
+    "name": "Thiago Fernández"
+   },
+   {
+    "qid": "Q126595833",
+    "name": "Paco Cortés"
+   },
+   {
+    "qid": "Q137655056",
+    "name": "Nacho Pérez"
+   },
+   {
+    "qid": "Q112074138",
+    "name": "Álex Primo"
+   },
+   {
+    "qid": "Q141106447",
+    "name": "Marc Santos"
+   },
+   {
+    "qid": null,
+    "name": "Luismi Pérez"
+   },
+   {
+    "qid": null,
+    "name": "Manel Usedo"
+   },
+   {
+    "qid": null,
+    "name": "Huseini Nakoha"
+   },
+   {
+    "qid": null,
+    "name": "Igor Galdin"
+   },
+   {
+    "qid": null,
+    "name": "Aldiyar Nurgali"
+   },
+   {
+    "qid": null,
+    "name": "Alberto Calatrava"
+   },
+   {
+    "qid": null,
+    "name": "Alejandro Moya"
+   },
+   {
+    "qid": "Q123021820",
+    "name": "Dani Martín"
+   },
+   {
+    "qid": "Q126970592",
+    "name": "Martín Krug"
+   },
+   {
+    "qid": "Q112869138",
+    "name": "Tay Abed"
+   }
+  ]
+ },
+ "Q8857": {
+  "club": "Málaga CF",
+  "players": [
+   {
+    "qid": "Q38827144",
+    "name": "Alfonso Herrero"
+   },
+   {
+    "qid": "Q42393774",
+    "name": "Jens Cajuste"
+   },
+   {
+    "qid": "Q117006178",
+    "name": "Carlos Puga"
+   },
+   {
+    "qid": "Q16934993",
+    "name": "Einar Galilea"
+   },
+   {
+    "qid": "Q60734350",
+    "name": "Álex Pastor"
+   },
+   {
+    "qid": "Q66528969",
+    "name": "Ramón Enríquez"
+   },
+   {
+    "qid": "Q104708933",
+    "name": "Haitam Abaida"
+   },
+   {
+    "qid": "Q114060576",
+    "name": "Carlos Dotor"
+   },
+   {
+    "qid": "Q131227469",
+    "name": "Chupete"
+   },
+   {
+    "qid": "Q99304097",
+    "name": "David Larrubia"
+   },
+   {
+    "qid": "Q59914882",
+    "name": "Joaquín Muñoz"
+   },
+   {
+    "qid": "Q104889354",
+    "name": "José Salinas"
+   },
+   {
+    "qid": "Q131227431",
+    "name": "Carlos López"
+   },
+   {
+    "qid": "Q118918027",
+    "name": "Rafa"
+   },
+   {
+    "qid": "Q136290249",
+    "name": "Ángel Recio"
+   },
+   {
+    "qid": "Q114297826",
+    "name": "Diego Murillo"
+   },
+   {
+    "qid": "Q25475867",
+    "name": "Eneko Jauregi"
+   },
+   {
+    "qid": "Q49562140",
+    "name": "Pablo Martínez"
+   },
+   {
+    "qid": "Q53855510",
+    "name": "Juan Cruz"
+   },
+   {
+    "qid": "Q38681499",
+    "name": "Fernando Calero"
+   },
+   {
+    "qid": "Q117847874",
+    "name": "Adrián Niño"
+   },
+   {
+    "qid": "Q109943647",
+    "name": "Dani Lorenzo"
+   },
+   {
+    "qid": "Q123528006",
+    "name": "Izan Merino"
+   },
+   {
+    "qid": "Q106930365",
+    "name": "Julen Lobete"
+   },
+   {
+    "qid": "Q39189395",
+    "name": "Juan Berrocal"
+   },
+   {
+    "qid": "Q136557514",
+    "name": "Rafita"
+   },
+   {
+    "qid": "Q123945130",
+    "name": "Aarón Ochoa"
+   },
+   {
+    "qid": "Q117288501",
+    "name": "Adam Aznou"
+   },
+   {
+    "qid": null,
+    "name": "Óscar González"
+   },
+   {
+    "qid": null,
+    "name": "Joseph Otu"
+   },
+   {
+    "qid": null,
+    "name": "Andrés Céspedes"
+   },
+   {
+    "qid": "Q142102256",
+    "name": "Juani"
+   },
+   {
+    "qid": null,
+    "name": "Pablo Arriaza"
+   }
+  ]
+ },
+ "Q8760": {
+  "club": "Deportivo de A Coruña",
+  "players": [
+   {
+    "qid": "Q15522866",
+    "name": "Germán Parreño"
+   },
+   {
+    "qid": "Q112265111",
+    "name": "Adrià Altimira"
+   },
+   {
+    "qid": "Q107693749",
+    "name": "Arnau Comas"
+   },
+   {
+    "qid": "Q111253813",
+    "name": "Lucas Noubi"
+   },
+   {
+    "qid": "Q116760254",
+    "name": "Dani Barcia"
+   },
+   {
+    "qid": "Q114085673",
+    "name": "Marc Casadó"
+   },
+   {
+    "qid": "Q44977",
+    "name": "Pierre-Emerick Aubameyang"
+   },
+   {
+    "qid": "Q105227202",
+    "name": "Diego Villares"
+   },
+   {
+    "qid": "Q64032799",
+    "name": "Zakaria Eddahchouri"
+   },
+   {
+    "qid": "Q109886169",
+    "name": "Yeremay Hernández"
+   },
+   {
+    "qid": "Q118645205",
+    "name": "David Mella"
+   },
+   {
+    "qid": "Q102155408",
+    "name": "Giacomo Quagliata"
+   },
+   {
+    "qid": "Q110234646",
+    "name": "Leo Román"
+   },
+   {
+    "qid": "Q66606360",
+    "name": "Riki Rodríguez"
+   },
+   {
+    "qid": "Q38681528",
+    "name": "Miguel Loureiro"
+   },
+   {
+    "qid": "Q120647639",
+    "name": "Lorenzo Amatucci"
+   },
+   {
+    "qid": "Q20688718",
+    "name": "Angeliño"
+   },
+   {
+    "qid": "Q124788846",
+    "name": "Jonathan Asp Jensen"
+   },
+   {
+    "qid": "Q110292960",
+    "name": "Luismi Cruz"
+   },
+   {
+    "qid": "Q13634114",
+    "name": "José María Giménez"
+   },
+   {
+    "qid": "Q108369184",
+    "name": "Mario Soriano"
+   },
+   {
+    "qid": "Q135222025",
+    "name": "Bright Ede"
+   },
+   {
+    "qid": "Q625018",
+    "name": "Ximo Navarro"
+   },
+   {
+    "qid": "Q15221199",
+    "name": "Adama Traoré"
+   },
+   {
+    "qid": "Q27899245",
+    "name": "Álvaro Fernández"
+   },
+   {
+    "qid": "Q137432242",
+    "name": "Bil Nsongo"
+   },
+   {
+    "qid": null,
+    "name": "Martín Ochoa"
+   },
+   {
+    "qid": "Q117822385",
+    "name": "Kevin Sánchez"
+   },
+   {
+    "qid": "Q124041037",
+    "name": "Rubén López"
+   },
+   {
+    "qid": "Q118242360",
+    "name": "Yayo González"
+   },
+   {
+    "qid": "Q137425109",
+    "name": "Noé Carrillo"
+   },
+   {
+    "qid": "Q126127141",
+    "name": "Eric Puerto"
+   },
+   {
+    "qid": "Q124737310",
+    "name": "Teun Gijselhart"
+   },
+   {
+    "qid": "Q121600478",
+    "name": "Diego Gómez"
+   },
+   {
+    "qid": "Q108762713",
+    "name": "Charlie Patino"
+   }
+  ]
+ },
+ "Q10286": {
+  "club": "CA Osasuna",
+  "players": [
+   {
+    "qid": "Q24279005",
+    "name": "Sergio Herrera"
+   },
+   {
+    "qid": "Q114136986",
+    "name": "Jorge Herrando"
+   },
+   {
+    "qid": "Q15494540",
+    "name": "Lucas Torró"
+   },
+   {
+    "qid": "Q66528894",
+    "name": "Jon Moncayola"
+   },
+   {
+    "qid": "Q116603156",
+    "name": "Iker Muñoz"
+   },
+   {
+    "qid": "Q68499016",
+    "name": "Raúl García"
+   },
+   {
+    "qid": "Q64735295",
+    "name": "Aimar Oroz"
+   },
+   {
+    "qid": "Q32236556",
+    "name": "Kike Barja"
+   },
+   {
+    "qid": "Q3754541",
+    "name": "Aitor Fernández"
+   },
+   {
+    "qid": "Q1438885",
+    "name": "Rubén García"
+   },
+   {
+    "qid": "Q15696580",
+    "name": "Diego Rico"
+   },
+   {
+    "qid": "Q3884280",
+    "name": "Moi Gómez"
+   },
+   {
+    "qid": "Q17505049",
+    "name": "Ante Budimir"
+   },
+   {
+    "qid": "Q97573236",
+    "name": "Raúl Moro"
+   },
+   {
+    "qid": "Q30317774",
+    "name": "Valentin Rosier"
+   },
+   {
+    "qid": "Q21584345",
+    "name": "Romain Del Castillo"
+   },
+   {
+    "qid": "Q113154245",
+    "name": "Jonathan Dubasin"
+   },
+   {
+    "qid": "Q99659218",
+    "name": "Enzo Boyomo"
+   },
+   {
+    "qid": "Q113576903",
+    "name": "Abel Bretones"
+   },
+   {
+    "qid": "Q55640535",
+    "name": "Alejandro Catena"
+   },
+   {
+    "qid": "Q123680744",
+    "name": "Mauro Echegoyen"
+   },
+   {
+    "qid": "Q124659098",
+    "name": "Iñigo Arguibide"
+   },
+   {
+    "qid": "Q122417337",
+    "name": "Asier Osambela"
+   },
+   {
+    "qid": "Q130617648",
+    "name": "Rockson Yeboah"
+   },
+   {
+    "qid": null,
+    "name": "Asier Bonel"
+   },
+   {
+    "qid": null,
+    "name": "Rafa Fernández"
+   },
+   {
+    "qid": null,
+    "name": "Mikel Bermejo"
+   },
+   {
+    "qid": "Q134883919",
+    "name": "Unai Santos"
+   },
+   {
+    "qid": null,
+    "name": "Dimitrios Stamatakis"
+   },
+   {
+    "qid": null,
+    "name": "Anai Morales"
+   },
+   {
+    "qid": null,
+    "name": "Miguel Auría"
+   }
+  ]
+ },
+ "Q10300": {
+  "club": "Rayo Vallecano",
+  "players": [
+   {
+    "qid": "Q98815421",
+    "name": "Dani Cárdenas"
+   },
+   {
+    "qid": "Q63226171",
+    "name": "Andrei Rațiu"
+   },
+   {
+    "qid": "Q37282560",
+    "name": "Marash Kumbulla"
+   },
+   {
+    "qid": "Q38953857",
+    "name": "Pedro Díaz"
+   },
+   {
+    "qid": "Q28131394",
+    "name": "Luiz Felipe"
+   },
+   {
+    "qid": "Q67089591",
+    "name": "Pathé Ciss"
+   },
+   {
+    "qid": "Q20016464",
+    "name": "Isi Palazón"
+   },
+   {
+    "qid": "Q17627796",
+    "name": "Unai López"
+   },
+   {
+    "qid": "Q47464997",
+    "name": "Alemão"
+   },
+   {
+    "qid": "Q63928290",
+    "name": "Sergio Camello"
+   },
+   {
+    "qid": "Q65160117",
+    "name": "Randy Nteka"
+   },
+   {
+    "qid": "Q17622000",
+    "name": "Augusto Batalla"
+   },
+   {
+    "qid": "Q55108591",
+    "name": "Giorgi Tsitaishvili"
+   },
+   {
+    "qid": "Q53855488",
+    "name": "Mujaid Sadick"
+   },
+   {
+    "qid": "Q58174944",
+    "name": "Adrià Pedrosa"
+   },
+   {
+    "qid": "Q14777639",
+    "name": "Álvaro García"
+   },
+   {
+    "qid": "Q65159565",
+    "name": "Jorge de Frutos"
+   },
+   {
+    "qid": "Q972933",
+    "name": "Iván Balliu"
+   },
+   {
+    "qid": "Q113690540",
+    "name": "Fran Pérez"
+   },
+   {
+    "qid": "Q116481497",
+    "name": "Pelayo Fernández"
+   },
+   {
+    "qid": "Q56224005",
+    "name": "Óscar Valentín"
+   },
+   {
+    "qid": "Q2070240",
+    "name": "Florian Lejeune"
+   },
+   {
+    "qid": "Q17410409",
+    "name": "Emil Audero"
+   },
+   {
+    "qid": "Q111609883",
+    "name": "Jozhua Vertrouwd"
+   },
+   {
+    "qid": "Q141175719",
+    "name": "Gnangoro Bouare"
+   },
+   {
+    "qid": "Q124911780",
+    "name": "Rayane Belaid"
+   },
+   {
+    "qid": null,
+    "name": "Marco de las Sías"
+   },
+   {
+    "qid": null,
+    "name": "Sergio Lozano"
+   },
+   {
+    "qid": "Q136296058",
+    "name": "Samu Becerra"
+   },
+   {
+    "qid": null,
+    "name": "Adrián Molina"
+   },
+   {
+    "qid": null,
+    "name": "Marco Román"
+   },
+   {
+    "qid": null,
+    "name": "Iván Alonso"
+   },
+   {
+    "qid": "Q641387",
+    "name": "Raúl de Tomás"
+   },
+   {
+    "qid": "Q123203539",
+    "name": "Etienne Eto'o"
+   }
+  ]
+ },
+ "Q10315": {
+  "club": "Real Sociedad",
+  "players": [
+   {
+    "qid": "Q20492591",
+    "name": "Álex Remiro"
+   },
+   {
+    "qid": "Q113400106",
+    "name": "Jon Aramburu"
+   },
+   {
+    "qid": "Q60466652",
+    "name": "Aihen Muñoz"
+   },
+   {
+    "qid": "Q119591333",
+    "name": "Jon Gorrotxategi"
+   },
+   {
+    "qid": "Q23907908",
+    "name": "Igor Zubeldia"
+   },
+   {
+    "qid": "Q118876123",
+    "name": "Jon Martín"
+   },
+   {
+    "qid": "Q59823403",
+    "name": "Ander Barrenetxea"
+   },
+   {
+    "qid": "Q106930407",
+    "name": "Beñat Turrientes"
+   },
+   {
+    "qid": "Q111488644",
+    "name": "Orri Óskarsson"
+   },
+   {
+    "qid": "Q21195147",
+    "name": "Mikel Oyarzabal"
+   },
+   {
+    "qid": "Q16729477",
+    "name": "Gonçalo Guedes"
+   },
+   {
+    "qid": "Q131309598",
+    "name": "Job Ochieng"
+   },
+   {
+    "qid": "Q108861032",
+    "name": "Unai Marrero"
+   },
+   {
+    "qid": "Q27067753",
+    "name": "Takefusa Kubo"
+   },
+   {
+    "qid": "Q110652731",
+    "name": "Pablo Marín"
+   },
+   {
+    "qid": "Q96757612",
+    "name": "Jon Pacheco"
+   },
+   {
+    "qid": "Q30346413",
+    "name": "Sergio Gómez"
+   },
+   {
+    "qid": "Q26707913",
+    "name": "Carlos Soler"
+   },
+   {
+    "qid": "Q108187024",
+    "name": "Mamadou Sarr"
+   },
+   {
+    "qid": "Q19948076",
+    "name": "Álvaro Odriozola"
+   },
+   {
+    "qid": "Q20994432",
+    "name": "Yangel Herrera"
+   },
+   {
+    "qid": "Q118876190",
+    "name": "Héctor Fort"
+   },
+   {
+    "qid": "Q101073917",
+    "name": "Arsen Zakharyan"
+   },
+   {
+    "qid": "Q67999144",
+    "name": "Luka Sučić"
+   },
+   {
+    "qid": "Q136763194",
+    "name": "Ibai Aguirre"
+   },
+   {
+    "qid": "Q135521917",
+    "name": "Gorka Carrera"
+   },
+   {
+    "qid": "Q135901181",
+    "name": "Alex Lebarbier"
+   },
+   {
+    "qid": "Q131295708",
+    "name": "Alex Marchal"
+   },
+   {
+    "qid": "Q128140004",
+    "name": "Dani Díaz"
+   },
+   {
+    "qid": "Q123754569",
+    "name": "Aitor Fraga"
+   },
+   {
+    "qid": "Q123675383",
+    "name": "Kazunari Kita"
+   },
+   {
+    "qid": "Q124218201",
+    "name": "Luken Beitia"
+   },
+   {
+    "qid": null,
+    "name": "Theo Folgado"
+   },
+   {
+    "qid": "Q96483893",
+    "name": "Javi López"
+   },
+   {
+    "qid": "Q107297844",
+    "name": "Mikel Goti"
+   }
+  ]
+ },
+ "Q10329": {
+  "club": "Sevilla FC",
+  "players": [
+   {
+    "qid": "Q91531",
+    "name": "Odysseas Vlachodimos"
+   },
+   {
+    "qid": "Q104602884",
+    "name": "Juan Iglesias"
+   },
+   {
+    "qid": "Q128123377",
+    "name": "Julio Díaz"
+   },
+   {
+    "qid": "Q113894431",
+    "name": "Kike Salas"
+   },
+   {
+    "qid": "Q110156344",
+    "name": "Andrés Castrín"
+   },
+   {
+    "qid": "Q58494963",
+    "name": "Lucien Agoumé"
+   },
+   {
+    "qid": "Q104759578",
+    "name": "Alfon González"
+   },
+   {
+    "qid": "Q97303836",
+    "name": "Giorgi Kochorashvili"
+   },
+   {
+    "qid": "Q115181709",
+    "name": "Robbie Ure"
+   },
+   {
+    "qid": "Q110275927",
+    "name": "Peque Fernández"
+   },
+   {
+    "qid": "Q38053896",
+    "name": "Rubén Vargas"
+   },
+   {
+    "qid": "Q106860345",
+    "name": "Arouna Sangante"
+   },
+   {
+    "qid": "Q122724434",
+    "name": "Fran González"
+   },
+   {
+    "qid": "Q118744483",
+    "name": "Manu Bueno"
+   },
+   {
+    "qid": "Q5511325",
+    "name": "Fábio Cardoso"
+   },
+   {
+    "qid": "Q124256126",
+    "name": "Isaac Romero"
+   },
+   {
+    "qid": "Q21044405",
+    "name": "Gabriel Suazo"
+   },
+   {
+    "qid": "Q28966437",
+    "name": "Jon Guridi"
+   },
+   {
+    "qid": "Q105955387",
+    "name": "Lucas Stassin"
+   },
+   {
+    "qid": "Q66058411",
+    "name": "Félix Correia"
+   },
+   {
+    "qid": "Q37850911",
+    "name": "Chidera Ejuke"
+   },
+   {
+    "qid": "Q111220958",
+    "name": "José Ángel Carmona"
+   },
+   {
+    "qid": "Q27825292",
+    "name": "Marcão"
+   },
+   {
+    "qid": "Q56282611",
+    "name": "Youssouf Fofana"
+   },
+   {
+    "qid": "Q137393350",
+    "name": "Miguel Sierra"
+   },
+   {
+    "qid": null,
+    "name": "Rafa Romero"
+   },
+   {
+    "qid": null,
+    "name": "Manuel Ángel"
+   },
+   {
+    "qid": "Q136513524",
+    "name": "Nico Guillén"
+   },
+   {
+    "qid": null,
+    "name": "Jesús Cruz"
+   },
+   {
+    "qid": null,
+    "name": "Iker Muñoz"
+   },
+   {
+    "qid": "Q124052882",
+    "name": "Ibra Sow"
+   },
+   {
+    "qid": null,
+    "name": "Jesuly"
+   },
+   {
+    "qid": null,
+    "name": "Edu Altozano"
+   },
+   {
+    "qid": null,
+    "name": "Tamiou Kpebane"
+   },
+   {
+    "qid": null,
+    "name": "Marc Scuri"
+   },
+   {
+    "qid": null,
+    "name": "Adrián Pérez"
+   },
+   {
+    "qid": "Q58174944",
+    "name": "Adrià Pedrosa"
+   },
+   {
+    "qid": "Q21540971",
+    "name": "Rafa Mir"
+   }
+  ]
+ },
+ "Q10333": {
+  "club": "Valencia CF",
+  "players": [
+   {
+    "qid": "Q3973800",
+    "name": "Stole Dimitrievski"
+   },
+   {
+    "qid": "Q18224850",
+    "name": "Guido Rodríguez"
+   },
+   {
+    "qid": "Q107585778",
+    "name": "José Copete"
+   },
+   {
+    "qid": "Q26897360",
+    "name": "Mouctar Diakhaby"
+   },
+   {
+    "qid": "Q110268348",
+    "name": "César Tárrega"
+   },
+   {
+    "qid": "Q21584736",
+    "name": "Umar Sadiq"
+   },
+   {
+    "qid": "Q22001795",
+    "name": "Arnaut Danjuma"
+   },
+   {
+    "qid": "Q110603901",
+    "name": "Javi Guerra"
+   },
+   {
+    "qid": "Q42332208",
+    "name": "Hugo Duro"
+   },
+   {
+    "qid": "Q56752774",
+    "name": "Harvey Elliott"
+   },
+   {
+    "qid": "Q56223387",
+    "name": "Luis Rioja"
+   },
+   {
+    "qid": "Q57457070",
+    "name": "Justin de Haas"
+   },
+   {
+    "qid": "Q99539115",
+    "name": "Cristian Rivero"
+   },
+   {
+    "qid": "Q15396247",
+    "name": "José Gayà"
+   },
+   {
+    "qid": "Q22958979",
+    "name": "Aliou Dieng"
+   },
+   {
+    "qid": "Q113648535",
+    "name": "Diego López"
+   },
+   {
+    "qid": "Q22007369",
+    "name": "Pepelu"
+   },
+   {
+    "qid": "Q42332999",
+    "name": "Dani Raba"
+   },
+   {
+    "qid": "Q376902",
+    "name": "Dimitri Foulquier"
+   },
+   {
+    "qid": "Q107585775",
+    "name": "Jesús Vázquez"
+   },
+   {
+    "qid": "Q104439000",
+    "name": "Arnau Martínez"
+   },
+   {
+    "qid": "Q27922041",
+    "name": "Filip Ugrinić"
+   },
+   {
+    "qid": "Q22694710",
+    "name": "Pablo Maffeo"
+   },
+   {
+    "qid": "Q122839844",
+    "name": "Kayne van Oevelen"
+   },
+   {
+    "qid": "Q111188721",
+    "name": "Ryūnosuke Satō"
+   },
+   {
+    "qid": "Q20977918",
+    "name": "Sergi Canós"
+   },
+   {
+    "qid": "Q124209496",
+    "name": "David Otorbi"
+   },
+   {
+    "qid": null,
+    "name": "Alejandro Panach"
+   },
+   {
+    "qid": null,
+    "name": "Rodrigo Gamón"
+   },
+   {
+    "qid": "Q136303563",
+    "name": "Amos Wanjala"
+   },
+   {
+    "qid": "Q141506498",
+    "name": "Aaron Mayol"
+   },
+   {
+    "qid": "Q131436813",
+    "name": "Iker Córdoba"
+   },
+   {
+    "qid": "Q141541777",
+    "name": "Aimar Blázquez"
+   },
+   {
+    "qid": null,
+    "name": "Jaume Durà"
+   },
+   {
+    "qid": "Q121864792",
+    "name": "Marcos Navarro"
+   },
+   {
+    "qid": "Q141222347",
+    "name": "Vicent Abril"
+   },
+   {
+    "qid": "Q26704452",
+    "name": "André Almeida"
+   },
+   {
+    "qid": "Q140762523",
+    "name": "Lucas Núñez"
+   },
+   {
+    "qid": "Q112042175",
+    "name": "Mario Domínguez"
+   },
+   {
+    "qid": "Q129281312",
+    "name": "Víctor Fernández"
+   }
+  ]
+ },
+ "Q9617": {
+  "club": "Arsenal F.C.",
+  "players": [
+   {
+    "qid": "Q19665907",
+    "name": "David Raya"
+   },
+   {
+    "qid": "Q56868118",
+    "name": "William Saliba"
+   },
+   {
+    "qid": "Q110458872",
+    "name": "Cristhian Mosquera"
+   },
+   {
+    "qid": "Q27839155",
+    "name": "Ben White"
+   },
+   {
+    "qid": "Q101053044",
+    "name": "Piero Hincapié"
+   },
+   {
+    "qid": "Q25175970",
+    "name": "Gabriel Magalhães"
+   },
+   {
+    "qid": "Q59306386",
+    "name": "Bukayo Saka"
+   },
+   {
+    "qid": "Q16902219",
+    "name": "Martin Ødegaard"
+   },
+   {
+    "qid": "Q28445512",
+    "name": "Eberechi Eze"
+   },
+   {
+    "qid": "Q53952196",
+    "name": "Jurriën Timber"
+   },
+   {
+    "qid": "Q3195361",
+    "name": "Kepa Arrizabalaga"
+   },
+   {
+    "qid": "Q47075606",
+    "name": "Viktor Gyökeres"
+   },
+   {
+    "qid": "Q27063854",
+    "name": "Ezri Konsa"
+   },
+   {
+    "qid": "Q96182871",
+    "name": "Christos Tzolis"
+   },
+   {
+    "qid": "Q66801705",
+    "name": "Noni Madueke"
+   },
+   {
+    "qid": "Q17612631",
+    "name": "Mikel Merino"
+   },
+   {
+    "qid": "Q27310755",
+    "name": "Kai Havertz"
+   },
+   {
+    "qid": "Q56249966",
+    "name": "Illan Meslier"
+   },
+   {
+    "qid": "Q97999586",
+    "name": "Riccardo Calafiori"
+   },
+   {
+    "qid": "Q63384759",
+    "name": "Martín Zubimendi"
+   },
+   {
+    "qid": "Q58323172",
+    "name": "Bruno Guimarães"
+   },
+   {
+    "qid": "Q30007142",
+    "name": "Declan Rice"
+   },
+   {
+    "qid": "Q118571844",
+    "name": "Myles Lewis-Skelly"
+   },
+   {
+    "qid": "Q114027518",
+    "name": "Ethan Nwaneri"
+   },
+   {
+    "qid": "Q123512560",
+    "name": "Tommy Setford"
+   },
+   {
+    "qid": "Q129033718",
+    "name": "Jaden Dixon"
+   },
+   {
+    "qid": "Q136672473",
+    "name": "Andre Harriman-Annous"
+   },
+   {
+    "qid": "Q137920955",
+    "name": "Ife Ibrahim"
+   },
+   {
+    "qid": null,
+    "name": "Theo Julienne"
+   },
+   {
+    "qid": "Q127703410",
+    "name": "Ceadach O'Neill"
+   },
+   {
+    "qid": "Q130407434",
+    "name": "Jack Porter"
+   },
+   {
+    "qid": "Q130442747",
+    "name": "Max Dowman"
+   },
+   {
+    "qid": "Q137921069",
+    "name": "Brando Bailey-Joseph"
+   },
+   {
+    "qid": "Q135615356",
+    "name": "Marli Salmon"
+   },
+   {
+    "qid": "Q130304859",
+    "name": "Ismeal Kabia"
+   },
+   {
+    "qid": "Q122842417",
+    "name": "Charles Sagoe Jr"
+   }
+  ]
+ },
+ "Q9653": {
+  "club": "Ipswich Town F.C.",
+  "players": [
+   {
+    "qid": "Q60733809",
+    "name": "Alex Palmer"
+   },
+   {
+    "qid": "Q19356677",
+    "name": "Darnell Furlong"
+   },
+   {
+    "qid": "Q60194671",
+    "name": "Leif Davis"
+   },
+   {
+    "qid": "Q33129919",
+    "name": "Cédric Kipré"
+   },
+   {
+    "qid": "Q27908084",
+    "name": "Azor Matusiwa"
+   },
+   {
+    "qid": "Q21621180",
+    "name": "Issa Diop"
+   },
+   {
+    "qid": "Q105812639",
+    "name": "Abdul Fatawu"
+   },
+   {
+    "qid": "Q116464263",
+    "name": "Sindre Walle Egeli"
+   },
+   {
+    "qid": "Q40451970",
+    "name": "Zian Flemming"
+   },
+   {
+    "qid": "Q85872272",
+    "name": "Julio Enciso"
+   },
+   {
+    "qid": "Q106916429",
+    "name": "Jaden Philogene"
+   },
+   {
+    "qid": "Q26924424",
+    "name": "Florentino Luís"
+   },
+   {
+    "qid": "Q27915090",
+    "name": "Jack Taylor"
+   },
+   {
+    "qid": "Q117089936",
+    "name": "Emersonn"
+   },
+   {
+    "qid": "Q110086287",
+    "name": "Kasey McAteer"
+   },
+   {
+    "qid": "Q19594166",
+    "name": "Saša Lukić"
+   },
+   {
+    "qid": "Q66685109",
+    "name": "Jacob Greaves"
+   },
+   {
+    "qid": "Q19345715",
+    "name": "Exequiel Palacios"
+   },
+   {
+    "qid": "Q56331751",
+    "name": "Dara O'Shea"
+   },
+   {
+    "qid": "Q1173879",
+    "name": "David Button"
+   },
+   {
+    "qid": "Q18387424",
+    "name": "Christian Walton"
+   },
+   {
+    "qid": "Q13467456",
+    "name": "Chuba Akpom"
+   },
+   {
+    "qid": "Q87447048",
+    "name": "Marcelino Núñez"
+   },
+   {
+    "qid": "Q101310788",
+    "name": "Anis Mehmeti"
+   },
+   {
+    "qid": "Q42913004",
+    "name": "Kjell Scherpen"
+   },
+   {
+    "qid": "Q27990906",
+    "name": "Daizen Maeda"
+   },
+   {
+    "qid": "Q131366878",
+    "name": "Abdoul Ouattara"
+   },
+   {
+    "qid": "Q57078908",
+    "name": "Jack Clarke"
+   },
+   {
+    "qid": "Q80661874",
+    "name": "Ali Al-Hamadi"
+   },
+   {
+    "qid": "Q61906182",
+    "name": "Ben Johnson"
+   },
+   {
+    "qid": "Q51727160",
+    "name": "Chiedozie Ogbene"
+   },
+   {
+    "qid": "Q108353361",
+    "name": "Cameron Humphreys"
+   },
+   {
+    "qid": "Q122839844",
+    "name": "Kayne van Oevelen"
+   },
+   {
+    "qid": "Q105477368",
+    "name": "Cieran Slicker"
+   },
+   {
+    "qid": "Q16237035",
+    "name": "Sammie Szmodics"
+   }
+  ]
+ },
+ "Q18708": {
+  "club": "Fulham F.C.",
+  "players": [
+   {
+    "qid": "Q309966",
+    "name": "Bernd Leno"
+   },
+   {
+    "qid": "Q14495103",
+    "name": "Kenny Tete"
+   },
+   {
+    "qid": "Q97059010",
+    "name": "Calvin Bassey"
+   },
+   {
+    "qid": "Q28972640",
+    "name": "Jorge Cuenca"
+   },
+   {
+    "qid": "Q15943423",
+    "name": "Joachim Andersen"
+   },
+   {
+    "qid": "Q15054978",
+    "name": "Harrison Reed"
+   },
+   {
+    "qid": "Q118869601",
+    "name": "Gonzalo García"
+   },
+   {
+    "qid": "Q117661592",
+    "name": "César Palacios"
+   },
+   {
+    "qid": "Q97097982",
+    "name": "Rodrigo Muniz"
+   },
+   {
+    "qid": "Q1061904",
+    "name": "Tom Cairney"
+   },
+   {
+    "qid": "Q110056642",
+    "name": "Kevin"
+   },
+   {
+    "qid": "Q110466658",
+    "name": "Oscar Bobb"
+   },
+   {
+    "qid": "Q111586862",
+    "name": "Hugo Larsson"
+   },
+   {
+    "qid": "Q20675980",
+    "name": "Sander Berge"
+   },
+   {
+    "qid": "Q21091691",
+    "name": "Alex Iwobi"
+   },
+   {
+    "qid": "Q122227001",
+    "name": "Jonah Kusi-Asare"
+   },
+   {
+    "qid": "Q112214607",
+    "name": "Shea Charles"
+   },
+   {
+    "qid": "Q119454675",
+    "name": "Manuel Ángel"
+   },
+   {
+    "qid": "Q18041089",
+    "name": "Timothy Castagne"
+   },
+   {
+    "qid": "Q65948590",
+    "name": "David Affengruber"
+   },
+   {
+    "qid": "Q2070900",
+    "name": "Benjamin Lecomte"
+   },
+   {
+    "qid": "Q131518757",
+    "name": "Josh King"
+   },
+   {
+    "qid": "Q26250297",
+    "name": "Ryan Sessegnon"
+   },
+   {
+    "qid": "Q55820249",
+    "name": "Emile Smith Rowe"
+   },
+   {
+    "qid": "Q35778151",
+    "name": "Antonee Robinson"
+   },
+   {
+    "qid": null,
+    "name": "Alex Borto"
+   },
+   {
+    "qid": "Q140843161",
+    "name": "Alfie McNally"
+   },
+   {
+    "qid": "Q121829403",
+    "name": "Luc de Fougerolles"
+   },
+   {
+    "qid": "Q113800726",
+    "name": "Luke Harris"
+   },
+   {
+    "qid": "Q138763995",
+    "name": "Aaron Loupalo-Bi"
+   }
+  ]
+ },
+ "Q1128631": {
+  "club": "Leeds United F.C.",
+  "players": [
+   {
+    "qid": "Q107985608",
+    "name": "James Trafford"
+   },
+   {
+    "qid": "Q56223640",
+    "name": "Jayden Bogle"
+   },
+   {
+    "qid": "Q29318963",
+    "name": "Gabriel Gudmundsson"
+   },
+   {
+    "qid": "Q26250324",
+    "name": "Ethan Ampadu"
+   },
+   {
+    "qid": "Q106620882",
+    "name": "Tarik Muharemović"
+   },
+   {
+    "qid": "Q47658470",
+    "name": "Joe Rodon"
+   },
+   {
+    "qid": "Q30689579",
+    "name": "Daniel James"
+   },
+   {
+    "qid": "Q28542599",
+    "name": "Sean Longstaff"
+   },
+   {
+    "qid": "Q19956709",
+    "name": "Dominic Calvert-Lewin"
+   },
+   {
+    "qid": "Q2476368",
+    "name": "Harry Wilson"
+   },
+   {
+    "qid": "Q33129609",
+    "name": "Brenden Aaronson"
+   },
+   {
+    "qid": "Q39082413",
+    "name": "Lukas Nmecha"
+   },
+   {
+    "qid": "Q47088780",
+    "name": "Jaka Bijol"
+   },
+   {
+    "qid": "Q17124764",
+    "name": "Michael Zetterer"
+   },
+   {
+    "qid": "Q66712655",
+    "name": "Anton Stach"
+   },
+   {
+    "qid": "Q55286732",
+    "name": "Noah Okafor"
+   },
+   {
+    "qid": "Q4716779",
+    "name": "Alex Cairns"
+   },
+   {
+    "qid": "Q27920148",
+    "name": "Ao Tanaka"
+   },
+   {
+    "qid": "Q116052667",
+    "name": "Jean-Mattéo Bahoya"
+   },
+   {
+    "qid": "Q26251403",
+    "name": "James Justin"
+   },
+   {
+    "qid": "Q55865078",
+    "name": "Melvin Bard"
+   },
+   {
+    "qid": "Q18637339",
+    "name": "Nico Elvedi"
+   },
+   {
+    "qid": "Q66433945",
+    "name": "Ilia Gruev"
+   },
+   {
+    "qid": "Q140047230",
+    "name": "Jayden Lienou"
+   },
+   {
+    "qid": "Q115492364",
+    "name": "Mateo Joseph"
+   },
+   {
+    "qid": "Q100792975",
+    "name": "Wilfried Gnonto"
+   },
+   {
+    "qid": "Q55806994",
+    "name": "Sebastiaan Bornauw"
+   },
+   {
+    "qid": "Q130897055",
+    "name": "Sam Chambers"
+   },
+   {
+    "qid": "Q23893097",
+    "name": "Lucas Perri"
+   },
+   {
+    "qid": "Q28532244",
+    "name": "Joël Piroe"
+   },
+   {
+    "qid": "Q76743396",
+    "name": "Largie Ramazani"
+   }
+  ]
+ },
+ "Q1130849": {
+  "club": "Liverpool F.C.",
+  "players": [
+   {
+    "qid": "Q18237361",
+    "name": "Alisson Becker"
+   },
+   {
+    "qid": "Q17505113",
+    "name": "Joe Gomez"
+   },
+   {
+    "qid": "Q10526787",
+    "name": "Wataru Endo"
+   },
+   {
+    "qid": "Q133903",
+    "name": "Virgil van Dijk"
+   },
+   {
+    "qid": "Q124283398",
+    "name": "Jérémy Jacquet"
+   },
+   {
+    "qid": "Q110874376",
+    "name": "Milos Kerkez"
+   },
+   {
+    "qid": "Q94699949",
+    "name": "Florian Wirtz"
+   },
+   {
+    "qid": "Q30134278",
+    "name": "Dominik Szoboszlai"
+   },
+   {
+    "qid": "Q23759917",
+    "name": "Alexander Isak"
+   },
+   {
+    "qid": "Q33297140",
+    "name": "Alexis Mac Allister"
+   },
+   {
+    "qid": "Q107031318",
+    "name": "Conor Bradley"
+   },
+   {
+    "qid": "Q26704703",
+    "name": "Federico Chiesa"
+   },
+   {
+    "qid": "Q126361834",
+    "name": "Giovanni Leoni"
+   },
+   {
+    "qid": "Q28801927",
+    "name": "Cody Gakpo"
+   },
+   {
+    "qid": "Q22005877",
+    "name": "Kostas Tsimikas"
+   },
+   {
+    "qid": "Q100602910",
+    "name": "Hugo Ekitike"
+   },
+   {
+    "qid": "Q121422889",
+    "name": "Víctor Muñoz"
+   },
+   {
+    "qid": "Q99529077",
+    "name": "Giorgi Mamardashvili"
+   },
+   {
+    "qid": "Q20127322",
+    "name": "Freddie Woodman"
+   },
+   {
+    "qid": "Q99670930",
+    "name": "Bradley Barcola"
+   },
+   {
+    "qid": "Q67198835",
+    "name": "Jeremie Frimpong"
+   },
+   {
+    "qid": "Q56332606",
+    "name": "Ronald Araújo"
+   },
+   {
+    "qid": "Q56257870",
+    "name": "Ryan Gravenberch"
+   },
+   {
+    "qid": "Q123367931",
+    "name": "Trey Nyoni"
+   },
+   {
+    "qid": "Q112791108",
+    "name": "Luke Chambers"
+   },
+   {
+    "qid": "Q118767830",
+    "name": "James McConnell"
+   },
+   {
+    "qid": "Q112503285",
+    "name": "Vítězslav Jaroš"
+   },
+   {
+    "qid": "Q118725657",
+    "name": "Lewis Koumas"
+   },
+   {
+    "qid": "Q131466230",
+    "name": "Rio Ngumoha"
+   },
+   {
+    "qid": "Q118724922",
+    "name": "Jayden Danns"
+   },
+   {
+    "qid": "Q115145113",
+    "name": "Harvey Davies"
+   },
+   {
+    "qid": "Q56752774",
+    "name": "Harvey Elliott"
+   },
+   {
+    "qid": "Q131721965",
+    "name": "Ármin Pécsi"
+   },
+   {
+    "qid": "Q94696146",
+    "name": "Calvin Ramsay"
+   },
+   {
+    "qid": "Q135583601",
+    "name": "Ifeanyi Ndukwe"
+   },
+   {
+    "qid": "Q104554107",
+    "name": "Kaide Gordon"
+   },
+   {
+    "qid": "Q113434149",
+    "name": "Isaac Mabaya"
+   },
+   {
+    "qid": "Q109296921",
+    "name": "Owen Beck"
+   },
+   {
+    "qid": "Q124691152",
+    "name": "Amara Nallo"
+   },
+   {
+    "qid": "Q118727330",
+    "name": "Wellity Lucky"
+   },
+   {
+    "qid": "Q118725094",
+    "name": "Calum Scanlon"
+   },
+   {
+    "qid": "Q118727397",
+    "name": "Kieran Morrison"
+   },
+   {
+    "qid": "Q19518278",
+    "name": "Diogo Jota"
+   }
+  ]
+ },
+ "Q223620": {
+  "club": "Deportivo Alavés",
+  "players": [
+   {
+    "qid": "Q20683269",
+    "name": "Antonio Sivera"
+   },
+   {
+    "qid": "Q106768944",
+    "name": "Nicolás Valentini"
+   },
+   {
+    "qid": "Q122188589",
+    "name": "Youssef Enríquez"
+   },
+   {
+    "qid": "Q2092171",
+    "name": "Denis Suárez"
+   },
+   {
+    "qid": "Q103838851",
+    "name": "Facundo Garcés"
+   },
+   {
+    "qid": "Q42383726",
+    "name": "Ander Guevara"
+   },
+   {
+    "qid": "Q134995930",
+    "name": "Ángel Pérez"
+   },
+   {
+    "qid": "Q30346565",
+    "name": "Antonio Blanco"
+   },
+   {
+    "qid": "Q10556350",
+    "name": "Mariano Díaz"
+   },
+   {
+    "qid": "Q21546191",
+    "name": "Carles Aleñá"
+   },
+   {
+    "qid": "Q7822898",
+    "name": "Toni Martínez"
+   },
+   {
+    "qid": "Q99430844",
+    "name": "Hugo Novoa"
+   },
+   {
+    "qid": "Q126361159",
+    "name": "Adrián Rodríguez"
+   },
+   {
+    "qid": "Q37777275",
+    "name": "Nahuel Tenaglia"
+   },
+   {
+    "qid": "Q16297897",
+    "name": "Lucas Boyé"
+   },
+   {
+    "qid": "Q116193470",
+    "name": "Ville Koski"
+   },
+   {
+    "qid": "Q3180002",
+    "name": "Jonny Otto"
+   },
+   {
+    "qid": "Q131295855",
+    "name": "Mikel Rodríguez"
+   },
+   {
+    "qid": "Q112237324",
+    "name": "Pablo Ibáñez"
+   },
+   {
+    "qid": "Q131395989",
+    "name": "Aitor Mañas"
+   },
+   {
+    "qid": "Q112805598",
+    "name": "Abde Rebbach"
+   },
+   {
+    "qid": "Q100144493",
+    "name": "Miguel Rodríguez"
+   },
+   {
+    "qid": "Q24258613",
+    "name": "Carlos Protesoni"
+   },
+   {
+    "qid": "Q124302982",
+    "name": "Selu Diallo"
+   },
+   {
+    "qid": "Q124288297",
+    "name": "Xanet Olaiz"
+   },
+   {
+    "qid": null,
+    "name": "Izei Hernández"
+   },
+   {
+    "qid": "Q127868977",
+    "name": "Grégoire Świderski"
+   },
+   {
+    "qid": "Q138808984",
+    "name": "Carlos Ballestero"
+   },
+   {
+    "qid": null,
+    "name": "Ibón Martinez de Aramaiona"
+   },
+   {
+    "qid": null,
+    "name": "Rubén Montero"
+   },
+   {
+    "qid": null,
+    "name": "Álvaro García"
+   },
+   {
+    "qid": "Q130053390",
+    "name": "Adrián Pica"
+   },
+   {
+    "qid": "Q123467183",
+    "name": "Egoitz Muñoz"
+   },
+   {
+    "qid": "Q123531959",
+    "name": "Gustavo Albarracín"
+   },
+   {
+    "qid": "Q112113592",
+    "name": "Unai Ropero"
+   }
+  ]
+ },
+ "Q19580": {
+  "club": "Coventry City F.C.",
+  "players": [
+   {
+    "qid": "Q96834825",
+    "name": "Oliver Dovin"
+   },
+   {
+    "qid": "Q36999329",
+    "name": "Ethan Pinnock"
+   },
+   {
+    "qid": "Q21572868",
+    "name": "Jay Dasilva"
+   },
+   {
+    "qid": "Q97059250",
+    "name": "Bobby Thomas"
+   },
+   {
+    "qid": "Q78488478",
+    "name": "Jack Rudoni"
+   },
+   {
+    "qid": "Q16236759",
+    "name": "Matt Grimes"
+   },
+   {
+    "qid": "Q62085112",
+    "name": "Tatsuhiro Sakamoto"
+   },
+   {
+    "qid": "Q130337999",
+    "name": "Caleb Yirenkyi"
+   },
+   {
+    "qid": "Q105062238",
+    "name": "Ellis Simms"
+   },
+   {
+    "qid": "Q27107132",
+    "name": "Ephron Mason-Clark"
+   },
+   {
+    "qid": "Q19787021",
+    "name": "Haji Wright"
+   },
+   {
+    "qid": "Q134547817",
+    "name": "Stephen Mfuni"
+   },
+   {
+    "qid": "Q16000020",
+    "name": "Ben Wilson"
+   },
+   {
+    "qid": "Q20932574",
+    "name": "Taiwo Awoniyi"
+   },
+   {
+    "qid": "Q56292818",
+    "name": "Frank Onyeka"
+   },
+   {
+    "qid": "Q108703725",
+    "name": "Loum Tchaouna"
+   },
+   {
+    "qid": "Q107985580",
+    "name": "Carl Rushworth"
+   },
+   {
+    "qid": "Q104733764",
+    "name": "Kaine Kesler-Hayden"
+   },
+   {
+    "qid": "Q1678818",
+    "name": "Jake Bidwell"
+   },
+   {
+    "qid": "Q30729099",
+    "name": "Joel Latibeaudiere"
+   },
+   {
+    "qid": "Q26251815",
+    "name": "Brandon Thomas-Asante"
+   },
+   {
+    "qid": "Q111805882",
+    "name": "Aurèle Amenda"
+   },
+   {
+    "qid": "Q5216541",
+    "name": "Dan Bentley"
+   },
+   {
+    "qid": "Q35554570",
+    "name": "Luke Woolfenden"
+   },
+   {
+    "qid": "Q66124842",
+    "name": "Milan van Ewijk"
+   },
+   {
+    "qid": "Q58754102",
+    "name": "Josh Eccles"
+   },
+   {
+    "qid": "Q100144433",
+    "name": "Victor Torp"
+   },
+   {
+    "qid": "Q66107406",
+    "name": "Yann Gboho"
+   },
+   {
+    "qid": "Q27995477",
+    "name": "Gustavo Hamer"
+   },
+   {
+    "qid": "Q124219755",
+    "name": "Sidiki Cherif"
+   },
+   {
+    "qid": null,
+    "name": "Tristen Batanwi"
+   },
+   {
+    "qid": null,
+    "name": "Riccardo Di Trolio"
+   },
+   {
+    "qid": null,
+    "name": "Elliot Betjemann"
+   },
+   {
+    "qid": null,
+    "name": "Luke Bell"
+   },
+   {
+    "qid": null,
+    "name": "Joseph McCallum"
+   },
+   {
+    "qid": null,
+    "name": "Oscar Varney"
+   },
+   {
+    "qid": null,
+    "name": "Mackenzie Stretton"
+   },
+   {
+    "qid": "Q125676489",
+    "name": "Aidan Dausch"
+   },
+   {
+    "qid": null,
+    "name": "Eliot Meredith"
+   },
+   {
+    "qid": null,
+    "name": "Tionne Critchlow-Woyo"
+   },
+   {
+    "qid": null,
+    "name": "Shay Dunn"
+   },
+   {
+    "qid": null,
+    "name": "George Shepherd"
+   },
+   {
+    "qid": "Q66391629",
+    "name": "Liam Kitching"
+   },
+   {
+    "qid": "Q98537537",
+    "name": "Raphael"
+   },
+   {
+    "qid": "Q117112129",
+    "name": "Miguel Ángel Brau"
+   },
+   {
+    "qid": null,
+    "name": "Isaac Moore"
+   },
+   {
+    "qid": "Q108514645",
+    "name": "Norman Bassette"
+   },
+   {
+    "qid": null,
+    "name": "Callum Perry"
+   },
+   {
+    "qid": null,
+    "name": "Harvey Broad"
+   },
+   {
+    "qid": null,
+    "name": "David Mantle"
+   },
+   {
+    "qid": "Q121542990",
+    "name": "Kai Andrews"
+   }
+  ]
+ },
+ "Q18711": {
+  "club": "Aston Villa F.C.",
+  "players": [
+   {
+    "qid": "Q67498669",
+    "name": "Zion Suzuki"
+   },
+   {
+    "qid": "Q23041943",
+    "name": "Matty Cash"
+   },
+   {
+    "qid": "Q4125587",
+    "name": "Victor Lindelöf"
+   },
+   {
+    "qid": "Q68485418",
+    "name": "Taylor Harwood-Bellis"
+   },
+   {
+    "qid": "Q16235643",
+    "name": "Tyrone Mings"
+   },
+   {
+    "qid": "Q326240",
+    "name": "Ross Barkley"
+   },
+   {
+    "qid": "Q10547335",
+    "name": "John McGinn"
+   },
+   {
+    "qid": "Q29962926",
+    "name": "Boubacar Kamara"
+   },
+   {
+    "qid": "Q18637343",
+    "name": "Emiliano Buendía"
+   },
+   {
+    "qid": "Q100144350",
+    "name": "Nicolas Jackson"
+   },
+   {
+    "qid": "Q97365426",
+    "name": "Matteo Ruggeri"
+   },
+   {
+    "qid": "Q43384100",
+    "name": "Pau Torres"
+   },
+   {
+    "qid": "Q111366053",
+    "name": "Alejandro Garnacho"
+   },
+   {
+    "qid": "Q24050378",
+    "name": "Tammy Abraham"
+   },
+   {
+    "qid": "Q129088593",
+    "name": "Ibrahim Mbaye"
+   },
+   {
+    "qid": "Q69495231",
+    "name": "Ian Maatsen"
+   },
+   {
+    "qid": "Q99328435",
+    "name": "Amadou Onana"
+   },
+   {
+    "qid": "Q104737263",
+    "name": "Lamare Bogarde"
+   },
+   {
+    "qid": "Q520721",
+    "name": "Leon Goretzka"
+   },
+   {
+    "qid": "Q50137347",
+    "name": "Aaron Wan-Bissaka"
+   },
+   {
+    "qid": "Q103312425",
+    "name": "João Gomes"
+   },
+   {
+    "qid": "Q133462797",
+    "name": "Brian Madjo"
+   },
+   {
+    "qid": "Q218937",
+    "name": "Marco Bizot"
+   },
+   {
+    "qid": "Q130279495",
+    "name": "James Wright"
+   },
+   {
+    "qid": "Q125376751",
+    "name": "Johan Manzambi"
+   },
+   {
+    "qid": "Q127257240",
+    "name": "Alysson"
+   },
+   {
+    "qid": "Q132719377",
+    "name": "Modou Kéba Cissé"
+   },
+   {
+    "qid": "Q137570377",
+    "name": "George Hemmings"
+   },
+   {
+    "qid": "Q116265572",
+    "name": "Andrés García"
+   },
+   {
+    "qid": "Q131139641",
+    "name": "Zépiqueno Redmond"
+   },
+   {
+    "qid": "Q98593672",
+    "name": "Evann Guessand"
+   },
+   {
+    "qid": "Q119719443",
+    "name": "Kosta Nedeljković"
+   },
+   {
+    "qid": "Q108200581",
+    "name": "Samuel Iling-Junior"
+   },
+   {
+    "qid": "Q105944501",
+    "name": "Joe Gauci"
+   },
+   {
+    "qid": "Q105104357",
+    "name": "Oliwier Zych"
+   },
+   {
+    "qid": "Q115688303",
+    "name": "Yasin Özcan"
+   },
+   {
+    "qid": "Q136338210",
+    "name": "Jamaldeen Jimoh-Aloba"
+   },
+   {
+    "qid": "Q130360244",
+    "name": "Travis Patterson"
+   },
+   {
+    "qid": "Q115814681",
+    "name": "Rory Wilson"
+   },
+   {
+    "qid": null,
+    "name": "Sam Lewis"
+   },
+   {
+    "qid": "Q129084705",
+    "name": "Mason Cotcher"
+   },
+   {
+    "qid": null,
+    "name": "Trai-Varn Mulley"
+   },
+   {
+    "qid": null,
+    "name": "Cole Brannigan"
+   },
+   {
+    "qid": null,
+    "name": "TJ Carroll"
+   },
+   {
+    "qid": "Q125918322",
+    "name": "Fletcher Boyd"
+   },
+   {
+    "qid": null,
+    "name": "Rhys Oakley"
+   },
+   {
+    "qid": "Q131139641",
+    "name": "Zépiqueno Redmond"
+   },
+   {
+    "qid": "Q136542147",
+    "name": "Triston Rowe"
+   },
+   {
+    "qid": "Q136032460",
+    "name": "Bradley Burrowes"
+   },
+   {
+    "qid": "Q118870489",
+    "name": "Kadan Young"
+   },
+   {
+    "qid": null,
+    "name": "Sam Proctor"
+   },
+   {
+    "qid": "Q130360134",
+    "name": "Aidan Borland"
+   },
+   {
+    "qid": "Q114027511",
+    "name": "Lino Sousa"
+   },
+   {
+    "qid": "Q123822976",
+    "name": "Tommi O'Reilly"
+   },
+   {
+    "qid": "Q120999726",
+    "name": "Josh Feeney"
+   },
+   {
+    "qid": "Q130360133",
+    "name": "Ben Broggio"
+   },
+   {
+    "qid": null,
+    "name": "Kane Taylor"
+   },
+   {
+    "qid": "Q141411144",
+    "name": "Luka Lynch"
+   }
+  ]
+ },
+ "Q18716": {
+  "club": "Newcastle United F.C.",
+  "players": [
+   {
+    "qid": "Q15999945",
+    "name": "Nick Pope"
+   },
+   {
+    "qid": "Q107930811",
+    "name": "Tino Livramento"
+   },
+   {
+    "qid": "Q110487162",
+    "name": "Lewis Hall"
+   },
+   {
+    "qid": "Q56183905",
+    "name": "Sven Botman"
+   },
+   {
+    "qid": "Q673691",
+    "name": "Fabian Schär"
+   },
+   {
+    "qid": "Q106625792",
+    "name": "Nico González"
+   },
+   {
+    "qid": "Q20047360",
+    "name": "Joelinton"
+   },
+   {
+    "qid": "Q135891358",
+    "name": "Aladji Bamba"
+   },
+   {
+    "qid": "Q28101965",
+    "name": "Yoane Wissa"
+   },
+   {
+    "qid": "Q111464601",
+    "name": "William Osula"
+   },
+   {
+    "qid": "Q27974879",
+    "name": "Harvey Barnes"
+   },
+   {
+    "qid": "Q87268125",
+    "name": "Malick Thiaw"
+   },
+   {
+    "qid": "Q129887028",
+    "name": "Sean Steur"
+   },
+   {
+    "qid": "Q125805788",
+    "name": "Bazoumana Touré"
+   },
+   {
+    "qid": "Q106805131",
+    "name": "Anthony Elanga"
+   },
+   {
+    "qid": "Q117041294",
+    "name": "Matias Fernandez-Pardo"
+   },
+   {
+    "qid": "Q100271491",
+    "name": "Lukáš Horníček"
+   },
+   {
+    "qid": "Q15622117",
+    "name": "Jacob Murphy"
+   },
+   {
+    "qid": "Q133248014",
+    "name": "Ewen Jaouen"
+   },
+   {
+    "qid": "Q40471152",
+    "name": "Joe Willock"
+   },
+   {
+    "qid": "Q6767750",
+    "name": "Mark Gillespie"
+   },
+   {
+    "qid": null,
+    "name": "Aidan Harris"
+   },
+   {
+    "qid": "Q5213217",
+    "name": "Dan Burn"
+   },
+   {
+    "qid": "Q65948595",
+    "name": "Amar Dedić"
+   },
+   {
+    "qid": "Q63228677",
+    "name": "Jacob Ramsey"
+   },
+   {
+    "qid": "Q118780753",
+    "name": "Lewis Miley"
+   },
+   {
+    "qid": "Q84158344",
+    "name": "Nick Woltemade"
+   },
+   {
+    "qid": "Q99366284",
+    "name": "Harrison Ashby"
+   },
+   {
+    "qid": "Q132177951",
+    "name": "Sean Neave"
+   },
+   {
+    "qid": "Q91531",
+    "name": "Odysseas Vlachodimos"
+   },
+   {
+    "qid": "Q120868357",
+    "name": "Alex Murphy"
+   },
+   {
+    "qid": "Q129257493",
+    "name": "Antonio Cordero"
+   },
+   {
+    "qid": null,
+    "name": "Kyran Thompson"
+   },
+   {
+    "qid": "Q130539360",
+    "name": "Park Seung-soo"
+   },
+   {
+    "qid": "Q127867854",
+    "name": "Miodrag Pivaš"
+   },
+   {
+    "qid": "Q125338651",
+    "name": "Vakhtang Salia"
+   },
+   {
+    "qid": "Q131745460",
+    "name": "Trevan Sanusi"
+   },
+   {
+    "qid": "Q119522327",
+    "name": "Leo Shahar"
+   },
+   {
+    "qid": "Q137011789",
+    "name": "Sam Alabi"
+   },
+   {
+    "qid": null,
+    "name": "Mason Miley"
+   },
+   {
+    "qid": null,
+    "name": "Michael Mills"
+   }
+  ]
+ },
+ "Q18739": {
+  "club": "Sunderland A.F.C.",
+  "players": [
+   {
+    "qid": "Q28868192",
+    "name": "Kevin Danso"
+   },
+   {
+    "qid": "Q56588154",
+    "name": "Dan Ballard"
+   },
+   {
+    "qid": "Q135855436",
+    "name": "Dayann Methalie"
+   },
+   {
+    "qid": "Q113510254",
+    "name": "Chemsdine Talbi"
+   },
+   {
+    "qid": "Q16229852",
+    "name": "Alan Browne"
+   },
+   {
+    "qid": "Q57456997",
+    "name": "Brian Brobbey"
+   },
+   {
+    "qid": "Q109301509",
+    "name": "Nilson Angulo"
+   },
+   {
+    "qid": "Q116077683",
+    "name": "Chris Rigg"
+   },
+   {
+    "qid": "Q2036160",
+    "name": "Thomas Meunier"
+   },
+   {
+    "qid": "Q16236417",
+    "name": "Luke O'Nien"
+   },
+   {
+    "qid": "Q121032499",
+    "name": "Romaine Mundle"
+   },
+   {
+    "qid": "Q41800131",
+    "name": "Omar Alderete"
+   },
+   {
+    "qid": "Q24451748",
+    "name": "Reinildo"
+   },
+   {
+    "qid": "Q58484930",
+    "name": "Wilson Isidor"
+   },
+   {
+    "qid": "Q108924143",
+    "name": "Habib Diarra"
+   },
+   {
+    "qid": "Q20745071",
+    "name": "Nordi Mukiele"
+   },
+   {
+    "qid": "Q7519380",
+    "name": "Simon Moore"
+   },
+   {
+    "qid": "Q122789696",
+    "name": "Robin Roefs"
+   },
+   {
+    "qid": "Q112112992",
+    "name": "Noah Sadiki"
+   },
+   {
+    "qid": "Q64009974",
+    "name": "Enzo Le Fée"
+   },
+   {
+    "qid": "Q140986989",
+    "name": "Jules Ahoka"
+   },
+   {
+    "qid": "Q74222613",
+    "name": "Melker Ellborg"
+   },
+   {
+    "qid": "Q110425651",
+    "name": "Trai Hume"
+   },
+   {
+    "qid": "Q514427",
+    "name": "Granit Xhaka"
+   },
+   {
+    "qid": "Q137796970",
+    "name": "Jocelin Ta Bi"
+   },
+   {
+    "qid": "Q113133054",
+    "name": "Malick Fofana"
+   },
+   {
+    "qid": "Q106860208",
+    "name": "Abdoullah Ba"
+   },
+   {
+    "qid": "Q136525746",
+    "name": "Juan Riquelme Angulo"
+   },
+   {
+    "qid": "Q117866426",
+    "name": "Timur Tutierov"
+   },
+   {
+    "qid": "Q104543610",
+    "name": "Jenson Seelt"
+   },
+   {
+    "qid": "Q107742783",
+    "name": "Simon Adingra"
+   },
+   {
+    "qid": "Q126137074",
+    "name": "Milan Aleksić"
+   },
+   {
+    "qid": "Q67853785",
+    "name": "Aji Alese"
+   }
+  ]
+ },
+ "Q18741": {
+  "club": "Tottenham Hotspur F.C.",
+  "players": [
+   {
+    "qid": "Q15915040",
+    "name": "Andy Robertson"
+   },
+   {
+    "qid": "Q21620666",
+    "name": "Tosin Adarabioyo"
+   },
+   {
+    "qid": "Q23413053",
+    "name": "Marcos Senesi"
+   },
+   {
+    "qid": "Q66828825",
+    "name": "Jan Paul van Hecke"
+   },
+   {
+    "qid": "Q65925174",
+    "name": "Xavi Simons"
+   },
+   {
+    "qid": "Q44737408",
+    "name": "Conor Gallagher"
+   },
+   {
+    "qid": "Q20806743",
+    "name": "Richarlison"
+   },
+   {
+    "qid": "Q17517177",
+    "name": "James Maddison"
+   },
+   {
+    "qid": "Q108106700",
+    "name": "Mathys Tel"
+   },
+   {
+    "qid": "Q73825355",
+    "name": "Destiny Udogie"
+   },
+   {
+    "qid": "Q114826394",
+    "name": "Archie Gray"
+   },
+   {
+    "qid": "Q115371638",
+    "name": "Lucas Bergvall"
+   },
+   {
+    "qid": "Q43402334",
+    "name": "Sandro Tonali"
+   },
+   {
+    "qid": "Q99485542",
+    "name": "Sávio"
+   },
+   {
+    "qid": "Q114870703",
+    "name": "Mateus Fernandes"
+   },
+   {
+    "qid": "Q18336397",
+    "name": "Dominic Solanke"
+   },
+   {
+    "qid": "Q56877051",
+    "name": "Mohammed Kudus"
+   },
+   {
+    "qid": "Q59914139",
+    "name": "Dejan Kulusevski"
+   },
+   {
+    "qid": "Q28065104",
+    "name": "Omar Marmoush"
+   },
+   {
+    "qid": "Q44080929",
+    "name": "Pedro Porro"
+   },
+   {
+    "qid": "Q58494476",
+    "name": "Mykhailo Mudryk"
+   },
+   {
+    "qid": "Q113464781",
+    "name": "Wilson Odobert"
+   },
+   {
+    "qid": "Q18817134",
+    "name": "Rodrigo Bentancur"
+   },
+   {
+    "qid": "Q124647398",
+    "name": "Antonín Kinský"
+   },
+   {
+    "qid": "Q93555",
+    "name": "Ben Davies"
+   },
+   {
+    "qid": "Q69812902",
+    "name": "Micky van de Ven"
+   },
+   {
+    "qid": "Q510401",
+    "name": "Martin Dúbravka"
+   },
+   {
+    "qid": "Q107316392",
+    "name": "Brandon Austin"
+   },
+   {
+    "qid": "Q136677630",
+    "name": "Jun'ai Byfield"
+   },
+   {
+    "qid": "Q133455007",
+    "name": "Luca Williams-Barnett"
+   },
+   {
+    "qid": "Q44083681",
+    "name": "Guglielmo Vicario"
+   },
+   {
+    "qid": "Q111113892",
+    "name": "Kōta Takai"
+   },
+   {
+    "qid": "Q104877690",
+    "name": "Pape Matar Sarr"
+   },
+   {
+    "qid": "Q124661440",
+    "name": "Souza"
+   },
+   {
+    "qid": "Q119700600",
+    "name": "Mikey Moore"
+   },
+   {
+    "qid": "Q28868192",
+    "name": "Kevin Danso"
+   },
+   {
+    "qid": "Q86835512",
+    "name": "Radu Drăgușin"
+   },
+   {
+    "qid": "Q126684328",
+    "name": "Yang Min-hyeok"
+   },
+   {
+    "qid": "Q123353679",
+    "name": "Alfie Dorrington"
+   },
+   {
+    "qid": "Q131573499",
+    "name": "Callum Olusesi"
+   },
+   {
+    "qid": "Q138681810",
+    "name": "James Rowswell"
+   },
+   {
+    "qid": "Q123652463",
+    "name": "Jamie Donley"
+   },
+   {
+    "qid": "Q118915232",
+    "name": "George Abbott"
+   },
+   {
+    "qid": "Q131953986",
+    "name": "Damola Ajayi"
+   }
+  ]
+ },
+ "Q19453": {
+  "club": "Brighton & Hove Albion F.C.",
+  "players": [
+   {
+    "qid": "Q98682558",
+    "name": "Bart Verbruggen"
+   },
+   {
+    "qid": "Q98561102",
+    "name": "Jaouen Hadjam"
+   },
+   {
+    "qid": "Q78218410",
+    "name": "Pascal Struijk"
+   },
+   {
+    "qid": "Q6536506",
+    "name": "Lewis Dunk"
+   },
+   {
+    "qid": "Q44395063",
+    "name": "Kaoru Mitoma"
+   },
+   {
+    "qid": "Q118791841",
+    "name": "Jack Hinshelwood"
+   },
+   {
+    "qid": "Q115973968",
+    "name": "Stefanos Tzimas"
+   },
+   {
+    "qid": "Q74051767",
+    "name": "Georginio Rutter"
+   },
+   {
+    "qid": "Q115399505",
+    "name": "Yankuba Minteh"
+   },
+   {
+    "qid": "Q112988067",
+    "name": "Promise David"
+   },
+   {
+    "qid": "Q509489",
+    "name": "Pascal Groß"
+   },
+   {
+    "qid": "Q127932393",
+    "name": "Chema Andrés"
+   },
+   {
+    "qid": "Q117350353",
+    "name": "Ibrahim Osman"
+   },
+   {
+    "qid": "Q117360254",
+    "name": "Charalampos Kostoulas"
+   },
+   {
+    "qid": "Q85038325",
+    "name": "Costinha"
+   },
+   {
+    "qid": "Q19968607",
+    "name": "Olivier Boscagli"
+   },
+   {
+    "qid": "Q509809",
+    "name": "Jason Steele"
+   },
+   {
+    "qid": "Q26719541",
+    "name": "Ferdi Kadıoğlu"
+   },
+   {
+    "qid": "Q115978703",
+    "name": "Diego Gómez"
+   },
+   {
+    "qid": "Q103979811",
+    "name": "Yasin Ayari"
+   },
+   {
+    "qid": "Q58767078",
+    "name": "Mats Wieffer"
+   },
+   {
+    "qid": "Q68650133",
+    "name": "Evan Ferguson"
+   },
+   {
+    "qid": "Q85928265",
+    "name": "Maxim De Cuyper"
+   },
+   {
+    "qid": "Q55813157",
+    "name": "Michael Svoboda"
+   },
+   {
+    "qid": "Q35829599",
+    "name": "Matt O'Riley"
+   },
+   {
+    "qid": "Q124734146",
+    "name": "Malick Yalcouyé"
+   },
+   {
+    "qid": "Q135491767",
+    "name": "Zadok Yohanna"
+   },
+   {
+    "qid": "Q98925668",
+    "name": "Tom McGill"
+   },
+   {
+    "qid": "Q105789835",
+    "name": "Femi Azeez"
+   },
+   {
+    "qid": "Q115162374",
+    "name": "Luka Vušković"
+   },
+   {
+    "qid": "Q110062925",
+    "name": "Eiran Cashin"
+   },
+   {
+    "qid": "Q121438432",
+    "name": "Amario Cozier-Duberry"
+   },
+   {
+    "qid": "Q113028093",
+    "name": "Facundo Buonanotte"
+   },
+   {
+    "qid": "Q116432094",
+    "name": "Brajan Gruda"
+   },
+   {
+    "qid": "Q137040896",
+    "name": "Rodrigo Rêgo"
+   },
+   {
+    "qid": "Q122878833",
+    "name": "Tommy Watson"
+   },
+   {
+    "qid": "Q137372560",
+    "name": "Freddie Simmonds"
+   },
+   {
+    "qid": null,
+    "name": "Josh Robertson"
+   },
+   {
+    "qid": "Q137189904",
+    "name": "Nehemiah Oriola"
+   },
+   {
+    "qid": null,
+    "name": "Shane Nti"
+   },
+   {
+    "qid": "Q141478491",
+    "name": "Younes Ibrahim"
+   },
+   {
+    "qid": "Q110442637",
+    "name": "Steven Hall"
+   }
+  ]
+ },
+ "Q19467": {
+  "club": "Crystal Palace F.C.",
+  "players": [
+   {
+    "qid": "Q28059260",
+    "name": "Dean Henderson"
+   },
+   {
+    "qid": "Q96943831",
+    "name": "Tyrick Mitchell"
+   },
+   {
+    "qid": "Q104784108",
+    "name": "Chadi Riad"
+   },
+   {
+    "qid": "Q23887767",
+    "name": "Axel Disasi"
+   },
+   {
+    "qid": "Q129404148",
+    "name": "Jaydee Canvot"
+   },
+   {
+    "qid": "Q26924482",
+    "name": "Ismaïla Sarr"
+   },
+   {
+    "qid": "Q16300824",
+    "name": "Jefferson Lerma"
+   },
+   {
+    "qid": "Q41259115",
+    "name": "Eddie Nketiah"
+   },
+   {
+    "qid": "Q100735281",
+    "name": "Yeremy Pino"
+   },
+   {
+    "qid": "Q53652291",
+    "name": "Dwight McNeil"
+   },
+   {
+    "qid": "Q123090257",
+    "name": "Zavier Gozo"
+   },
+   {
+    "qid": "Q26964668",
+    "name": "Jean-Philippe Mateta"
+   },
+   {
+    "qid": "Q21286402",
+    "name": "Takehiro Tomiyasu"
+   },
+   {
+    "qid": "Q20039495",
+    "name": "Daichi Kamada"
+   },
+   {
+    "qid": "Q133920",
+    "name": "Will Hughes"
+   },
+   {
+    "qid": "Q113488911",
+    "name": "Adam Wharton"
+   },
+   {
+    "qid": "Q129796620",
+    "name": "Honest Ahanor"
+   },
+   {
+    "qid": "Q28933132",
+    "name": "Jørgen Strand Larsen"
+   },
+   {
+    "qid": "Q53996595",
+    "name": "Quinten Timber"
+   },
+   {
+    "qid": "Q110805295",
+    "name": "Darío Osorio"
+   },
+   {
+    "qid": "Q118206666",
+    "name": "Anan Khalaili"
+   },
+   {
+    "qid": "Q60839691",
+    "name": "Chris Richards"
+   },
+   {
+    "qid": "Q47490408",
+    "name": "Cheick Doucouré"
+   },
+   {
+    "qid": "Q98593672",
+    "name": "Evann Guessand"
+   },
+   {
+    "qid": "Q102292155",
+    "name": "Óscar Mingueza"
+   },
+   {
+    "qid": "Q21061926",
+    "name": "Remi Matthews"
+   },
+   {
+    "qid": "Q21621029",
+    "name": "Ben Chilwell"
+   },
+   {
+    "qid": "Q17064018",
+    "name": "Walter Benítez"
+   },
+   {
+    "qid": "Q119079226",
+    "name": "Owen Goodman"
+   },
+   {
+    "qid": "Q20093885",
+    "name": "Borna Sosa"
+   },
+   {
+    "qid": "Q134607428",
+    "name": "Rio Cardines"
+   },
+   {
+    "qid": "Q109318489",
+    "name": "Matheus França"
+   },
+   {
+    "qid": "Q116284933",
+    "name": "Romain Esse"
+   },
+   {
+    "qid": "Q108094357",
+    "name": "Jesurun Rak-Sakyi"
+   }
+  ]
+ },
+ "Q19477": {
+  "club": "Hull City A.F.C.",
+  "players": [
+   {
+    "qid": "Q313089",
+    "name": "Jack Butland"
+   },
+   {
+    "qid": "Q22003774",
+    "name": "Lewie Coyle"
+   },
+   {
+    "qid": "Q59914064",
+    "name": "Ryan Giles"
+   },
+   {
+    "qid": "Q116413058",
+    "name": "Charlie Hughes"
+   },
+   {
+    "qid": "Q56254739",
+    "name": "Hidemasa Morita"
+   },
+   {
+    "qid": "Q21592164",
+    "name": "Semi Ajayi"
+   },
+   {
+    "qid": "Q105482087",
+    "name": "Sorba Thomas"
+   },
+   {
+    "qid": "Q98829607",
+    "name": "Eliot Matazo"
+   },
+   {
+    "qid": "Q16239659",
+    "name": "Oli McBurnie"
+   },
+   {
+    "qid": "Q107294602",
+    "name": "Mohamed Belloumi"
+   },
+   {
+    "qid": "Q62209358",
+    "name": "Joe Gelhardt"
+   },
+   {
+    "qid": "Q17496506",
+    "name": "Dillon Phillips"
+   },
+   {
+    "qid": "Q119997086",
+    "name": "Jens Hjertø-Dahl"
+   },
+   {
+    "qid": "Q150332",
+    "name": "John Egan"
+   },
+   {
+    "qid": "Q18142105",
+    "name": "Paddy McNair"
+   },
+   {
+    "qid": "Q110654763",
+    "name": "Brooke Norton-Cuffy"
+   },
+   {
+    "qid": "Q67228775",
+    "name": "Konstantinos Tzolakis"
+   },
+   {
+    "qid": "Q113467730",
+    "name": "Óscar Zambrano"
+   },
+   {
+    "qid": "Q117789805",
+    "name": "Elliot Stroud"
+   },
+   {
+    "qid": "Q133105064",
+    "name": "Lucas Herrington"
+   },
+   {
+    "qid": "Q18128628",
+    "name": "Matt Targett"
+   },
+   {
+    "qid": "Q112801051",
+    "name": "Darko Gyabi"
+   },
+   {
+    "qid": "Q17496496",
+    "name": "Matt Crooks"
+   },
+   {
+    "qid": "Q18627270",
+    "name": "Kieran Dowell"
+   },
+   {
+    "qid": "Q48545157",
+    "name": "Regan Slater"
+   },
+   {
+    "qid": "Q124260632",
+    "name": "Ilyas Ansah"
+   },
+   {
+    "qid": "Q97349304",
+    "name": "Lucas Gourna-Douath"
+   },
+   {
+    "qid": "Q116053269",
+    "name": "Nobel Mendy"
+   },
+   {
+    "qid": "Q27832286",
+    "name": "Abdülkadir Ömür"
+   },
+   {
+    "qid": "Q126031006",
+    "name": "Christos Mouzakitis"
+   },
+   {
+    "qid": "Q111027477",
+    "name": "Tim Iroegbunam"
+   },
+   {
+    "qid": "Q131826846",
+    "name": "Robinio Vaz"
+   },
+   {
+    "qid": "Q98777530",
+    "name": "Mohamed-Ali Cho"
+   },
+   {
+    "qid": "Q110966213",
+    "name": "Harvey Cartwright"
+   },
+   {
+    "qid": "Q117474288",
+    "name": "Thimothée Lo-Tutala"
+   },
+   {
+    "qid": "Q124157117",
+    "name": "Matty Jacob"
+   },
+   {
+    "qid": "Q50505969",
+    "name": "Liam Millar"
+   },
+   {
+    "qid": "Q109460255",
+    "name": "Mason Burstow"
+   },
+   {
+    "qid": "Q128123226",
+    "name": "Stan Ashbee"
+   },
+   {
+    "qid": null,
+    "name": "Ed Devine"
+   },
+   {
+    "qid": null,
+    "name": "Archie Howard"
+   },
+   {
+    "qid": null,
+    "name": "George Goodman"
+   },
+   {
+    "qid": null,
+    "name": "Zac Jagielka"
+   },
+   {
+    "qid": null,
+    "name": "Charlie Leach"
+   },
+   {
+    "qid": null,
+    "name": "Alfie Maskell"
+   },
+   {
+    "qid": null,
+    "name": "Josh Ocaya"
+   },
+   {
+    "qid": null,
+    "name": "Ben Robinson"
+   },
+   {
+    "qid": null,
+    "name": "Khiani Shombe"
+   },
+   {
+    "qid": null,
+    "name": "Reuben Silk"
+   },
+   {
+    "qid": "Q136345041",
+    "name": "Kieran Wilson"
+   },
+   {
+    "qid": "Q123737444",
+    "name": "Tyrell Sellars-Fleming"
+   },
+   {
+    "qid": null,
+    "name": "Calvin Okike {{small"
+   },
+   {
+    "qid": "Q133544851",
+    "name": "Hugh Parker"
+   },
+   {
+    "qid": "Q134664423",
+    "name": "Cathal McCarthy"
+   },
+   {
+    "qid": null,
+    "name": "Ramell Carter {{small"
+   },
+   {
+    "qid": "Q131317904",
+    "name": "James Debayo"
+   },
+   {
+    "qid": null,
+    "name": "Nathan Tinsdale {{small"
+   },
+   {
+    "qid": null,
+    "name": "George Akinniranye"
+   },
+   {
+    "qid": null,
+    "name": "Alex Edey"
+   },
+   {
+    "qid": null,
+    "name": "Ted Gode"
+   },
+   {
+    "qid": null,
+    "name": "Sasha Gomeniuk"
+   },
+   {
+    "qid": null,
+    "name": "Albert Matique"
+   },
+   {
+    "qid": null,
+    "name": "Bobby Moore"
+   },
+   {
+    "qid": null,
+    "name": "Kerr Reynolds"
+   },
+   {
+    "qid": null,
+    "name": "Dellan Robinson"
+   },
+   {
+    "qid": null,
+    "name": "Emmanuel Sarpong"
+   },
+   {
+    "qid": null,
+    "name": "Ekemini Umoren"
+   },
+   {
+    "qid": null,
+    "name": "Coist Walker"
+   }
+  ]
+ },
+ "Q19490": {
+  "club": "Nottingham Forest F.C.",
+  "players": [
+   {
+    "qid": "Q116753805",
+    "name": "Ousmane Diomande"
+   },
+   {
+    "qid": "Q72921909",
+    "name": "Neco Williams"
+   },
+   {
+    "qid": "Q118220069",
+    "name": "Murillo"
+   },
+   {
+    "qid": "Q27832634",
+    "name": "Ibrahim Sangaré"
+   },
+   {
+    "qid": "Q42396622",
+    "name": "Callum Hudson-Odoi"
+   },
+   {
+    "qid": "Q29419531",
+    "name": "Nicolás Domínguez"
+   },
+   {
+    "qid": "Q74548",
+    "name": "Chris Wood"
+   },
+   {
+    "qid": "Q28147578",
+    "name": "Morgan Gibbs-White"
+   },
+   {
+    "qid": "Q65030995",
+    "name": "Igor Jesus"
+   },
+   {
+    "qid": "Q66685965",
+    "name": "John Victor"
+   },
+   {
+    "qid": "Q61439485",
+    "name": "Dan Ndoye"
+   },
+   {
+    "qid": "Q70068408",
+    "name": "Arnaud Kalimuendo"
+   },
+   {
+    "qid": "Q99584177",
+    "name": "Liam Delap"
+   },
+   {
+    "qid": "Q20190657",
+    "name": "Xaver Schlager"
+   },
+   {
+    "qid": "Q28794002",
+    "name": "Ryan Yates"
+   },
+   {
+    "qid": "Q123383036",
+    "name": "Jair Cunha"
+   },
+   {
+    "qid": "Q108653498",
+    "name": "James McAtee"
+   },
+   {
+    "qid": "Q96678379",
+    "name": "Luca Netz"
+   },
+   {
+    "qid": "Q6792066",
+    "name": "Matz Sels"
+   },
+   {
+    "qid": "Q56703599",
+    "name": "Daniel Muñoz"
+   },
+   {
+    "qid": "Q23887939",
+    "name": "Nikola Milenković"
+   },
+   {
+    "qid": "Q70276774",
+    "name": "Steven Benda"
+   },
+   {
+    "qid": "Q20730338",
+    "name": "Ola Aina"
+   },
+   {
+    "qid": "Q115751484",
+    "name": "Nicolò Savona"
+   },
+   {
+    "qid": "Q85786276",
+    "name": "Morato"
+   },
+   {
+    "qid": "Q118611497",
+    "name": "Eric da Silva Moreira"
+   },
+   {
+    "qid": "Q111145131",
+    "name": "Omari Hutchinson"
+   },
+   {
+    "qid": "Q99672568",
+    "name": "Dilane Bakwa"
+   },
+   {
+    "qid": "Q121353909",
+    "name": "Tyler Bindon"
+   },
+   {
+    "qid": "Q113586764",
+    "name": "Zach Abbott"
+   },
+   {
+    "qid": "Q118592236",
+    "name": "Cuiabano"
+   },
+   {
+    "qid": "Q105945662",
+    "name": "Jota Silva"
+   },
+   {
+    "qid": null,
+    "name": "Aaron Bott"
+   },
+   {
+    "qid": null,
+    "name": "Luke Campbell"
+   },
+   {
+    "qid": null,
+    "name": "George Murray-Jones"
+   },
+   {
+    "qid": null,
+    "name": "Keehan Willows"
+   },
+   {
+    "qid": null,
+    "name": "Ethan Broomes"
+   },
+   {
+    "qid": null,
+    "name": "David Modupe"
+   },
+   {
+    "qid": null,
+    "name": "Jamie Newton"
+   },
+   {
+    "qid": "Q135660562",
+    "name": "Matthew Orr"
+   },
+   {
+    "qid": null,
+    "name": "Buba Sanneh"
+   },
+   {
+    "qid": "Q137092093",
+    "name": "Jimmy Sinclair"
+   },
+   {
+    "qid": null,
+    "name": "Kristian Clarke"
+   },
+   {
+    "qid": null,
+    "name": "Blaine McClure"
+   },
+   {
+    "qid": "Q124429026",
+    "name": "Grady McDonnell"
+   },
+   {
+    "qid": null,
+    "name": "Chinaza Nwosu"
+   },
+   {
+    "qid": null,
+    "name": "Fuad Smith"
+   },
+   {
+    "qid": null,
+    "name": "Archie Whitehall"
+   },
+   {
+    "qid": null,
+    "name": "Jayden Powell"
+   },
+   {
+    "qid": null,
+    "name": "Gabriel Schluter"
+   },
+   {
+    "qid": null,
+    "name": "Kalum Thompson"
+   },
+   {
+    "qid": "Q135925838",
+    "name": "Josh Powell"
+   },
+   {
+    "qid": null,
+    "name": "Frank Djamna"
+   },
+   {
+    "qid": null,
+    "name": "Cherif Yaya"
+   },
+   {
+    "qid": null,
+    "name": "Zyan Blake"
+   },
+   {
+    "qid": "Q126454356",
+    "name": "Donnell McNeilly"
+   },
+   {
+    "qid": null,
+    "name": "Lamin Sillah"
+   }
+  ]
+ },
+ "Q19568": {
+  "club": "AFC Bournemouth",
+  "players": [
+   {
+    "qid": "Q98431212",
+    "name": "Đorđe Petrović"
+   },
+   {
+    "qid": "Q57242266",
+    "name": "Julián Araujo"
+   },
+   {
+    "qid": "Q98198106",
+    "name": "Adrien Truffert"
+   },
+   {
+    "qid": "Q17496370",
+    "name": "Lewis Cook"
+   },
+   {
+    "qid": "Q60734582",
+    "name": "James Hill"
+   },
+   {
+    "qid": "Q121142176",
+    "name": "Julio Soler"
+   },
+   {
+    "qid": "Q27909737",
+    "name": "David Brooks"
+   },
+   {
+    "qid": "Q106778648",
+    "name": "Alex Scott"
+   },
+   {
+    "qid": "Q69975567",
+    "name": "Evanilson"
+   },
+   {
+    "qid": "Q16236700",
+    "name": "Ryan Christie"
+   },
+   {
+    "qid": "Q110739094",
+    "name": "Ben Gannon-Doak"
+   },
+   {
+    "qid": "Q19871581",
+    "name": "Tyler Adams"
+   },
+   {
+    "qid": "Q111962649",
+    "name": "António Silva"
+   },
+   {
+    "qid": "Q59065",
+    "name": "Adam Smith"
+   },
+   {
+    "qid": "Q37996874",
+    "name": "Marcus Tavernier"
+   },
+   {
+    "qid": "Q348813",
+    "name": "Fraser Forster"
+   },
+   {
+    "qid": "Q59528545",
+    "name": "Bafodé Diakité"
+   },
+   {
+    "qid": "Q26934107",
+    "name": "Justin Kluivert"
+   },
+   {
+    "qid": "Q42317168",
+    "name": "Michele Di Gregorio"
+   },
+   {
+    "qid": "Q66586702",
+    "name": "Amine Adli"
+   },
+   {
+    "qid": "Q117774884",
+    "name": "Eli Junior Kroupi"
+   },
+   {
+    "qid": "Q110164175",
+    "name": "Juanlu Sánchez"
+   },
+   {
+    "qid": "Q125570083",
+    "name": "Alex Tóth"
+   },
+   {
+    "qid": "Q56641599",
+    "name": "Max Aarons"
+   },
+   {
+    "qid": "Q106766809",
+    "name": "Daniel Jebbison"
+   },
+   {
+    "qid": "Q114901851",
+    "name": "Álvaro Rodríguez"
+   },
+   {
+    "qid": "Q115937989",
+    "name": "Rayan"
+   },
+   {
+    "qid": "Q123150301",
+    "name": "Veljko Milosavljević"
+   },
+   {
+    "qid": "Q107558242",
+    "name": "Alex Paulsen"
+   },
+   {
+    "qid": "Q115806025",
+    "name": "Álex Jiménez"
+   },
+   {
+    "qid": "Q60286885",
+    "name": "Romain Faivre"
+   }
+  ]
+ },
+ "Q19571": {
+  "club": "Brentford F.C.",
+  "players": [
+   {
+    "qid": "Q64627435",
+    "name": "Caoimhín Kelleher"
+   },
+   {
+    "qid": "Q64010525",
+    "name": "Aaron Hickey"
+   },
+   {
+    "qid": "Q18637460",
+    "name": "Rico Henry"
+   },
+   {
+    "qid": "Q50398907",
+    "name": "Sepp van den Berg"
+   },
+   {
+    "qid": "Q97630957",
+    "name": "Yehor Yarmolyuk"
+   },
+   {
+    "qid": "Q103845834",
+    "name": "Kevin Schade"
+   },
+   {
+    "qid": "Q21264946",
+    "name": "Mathias Jensen"
+   },
+   {
+    "qid": "Q83639138",
+    "name": "Igor Thiago"
+   },
+   {
+    "qid": "Q36696872",
+    "name": "Josh Dasilva"
+   },
+   {
+    "qid": "Q108000402",
+    "name": "Dango Ouattara"
+   },
+   {
+    "qid": "Q107863326",
+    "name": "Hákon Valdimarsson"
+   },
+   {
+    "qid": "Q5022998",
+    "name": "Callum Wilson"
+   },
+   {
+    "qid": "Q104784711",
+    "name": "Fábio Carvalho"
+   },
+   {
+    "qid": "Q108067127",
+    "name": "Antoni Milambo"
+   },
+   {
+    "qid": "Q99296828",
+    "name": "Mamadou Sangaré"
+   },
+   {
+    "qid": "Q103417114",
+    "name": "Jaidon Anthony"
+   },
+   {
+    "qid": "Q18157457",
+    "name": "Kristoffer Ajer"
+   },
+   {
+    "qid": "Q63067287",
+    "name": "Nathan Collins"
+   },
+   {
+    "qid": "Q62269289",
+    "name": "Keane Lewis-Potter"
+   },
+   {
+    "qid": "Q45034698",
+    "name": "Mikkel Damsgaard"
+   },
+   {
+    "qid": "Q123479947",
+    "name": "El Hadji Malick Diouf"
+   },
+   {
+    "qid": "Q26212017",
+    "name": "Vitaly Janelt"
+   },
+   {
+    "qid": "Q104761621",
+    "name": "Ellery Balcombe"
+   },
+   {
+    "qid": "Q120668096",
+    "name": "Michael Kayode"
+   },
+   {
+    "qid": "Q117277515",
+    "name": "Kim Ji-soo"
+   },
+   {
+    "qid": "Q125179502",
+    "name": "Gustavo Nunes"
+   },
+   {
+    "qid": "Q123149162",
+    "name": "Jannik Schuster"
+   },
+   {
+    "qid": "Q121602801",
+    "name": "Kaye Furo"
+   },
+   {
+    "qid": "Q118957173",
+    "name": "Benjamin Fredrick"
+   },
+   {
+    "qid": "Q121307507",
+    "name": "Jayden Meghoma"
+   },
+   {
+    "qid": "Q122972260",
+    "name": "Yunus Emre Konak"
+   },
+   {
+    "qid": "Q133188139",
+    "name": "Julian Eyestone"
+   },
+   {
+    "qid": "Q135426296",
+    "name": "Benjamin Arthur"
+   },
+   {
+    "qid": "Q123187366",
+    "name": "Romelle Donovan"
+   },
+   {
+    "qid": "Q112821650",
+    "name": "Matthew Cox"
+   },
+   {
+    "qid": null,
+    "name": "Josh Stephenson"
+   },
+   {
+    "qid": "Q138321537",
+    "name": "Luka Bentt"
+   },
+   {
+    "qid": null,
+    "name": "Ollie Shield"
+   },
+   {
+    "qid": null,
+    "name": "Reggie Rose"
+   },
+   {
+    "qid": null,
+    "name": "Connor Wolfheimer"
+   },
+   {
+    "qid": "Q130569642",
+    "name": "Val Adedokun"
+   },
+   {
+    "qid": null,
+    "name": "Caelan Avenell"
+   },
+   {
+    "qid": null,
+    "name": "Matas Klimas"
+   },
+   {
+    "qid": null,
+    "name": "Conor McManus"
+   },
+   {
+    "qid": null,
+    "name": "Luca Picotto"
+   },
+   {
+    "qid": null,
+    "name": "Andre Grey"
+   },
+   {
+    "qid": "Q134984446",
+    "name": "Theo Mawene"
+   },
+   {
+    "qid": null,
+    "name": "Riley Owen"
+   },
+   {
+    "qid": "Q138808990",
+    "name": "Michel Boni"
+   },
+   {
+    "qid": null,
+    "name": "Isaac Holland"
+   },
+   {
+    "qid": "Q133566819",
+    "name": "Darwin Guagua"
+   },
+   {
+    "qid": "Q135602840",
+    "name": "Ben Krauhaus"
+   },
+   {
+    "qid": "Q122038690",
+    "name": "Michael Olakigbe"
+   }
+  ]
+ },
+ "Q50602": {
+  "club": "Manchester City F.C.",
+  "players": [
+   {
+    "qid": "Q20830808",
+    "name": "Gianluigi Donnarumma"
+   },
+   {
+    "qid": "Q21621168",
+    "name": "Rúben Dias"
+   },
+   {
+    "qid": "Q104762954",
+    "name": "Elliot Anderson"
+   },
+   {
+    "qid": "Q44737396",
+    "name": "Marc Guéhi"
+   },
+   {
+    "qid": "Q105956269",
+    "name": "Iliman Ndiaye"
+   },
+   {
+    "qid": "Q701297",
+    "name": "Mateo Kovačić"
+   },
+   {
+    "qid": "Q28967995",
+    "name": "Erling Haaland"
+   },
+   {
+    "qid": "Q64736321",
+    "name": "Rayan Cherki"
+   },
+   {
+    "qid": "Q59209505",
+    "name": "Jérémy Doku"
+   },
+   {
+    "qid": "Q16200385",
+    "name": "Marcus Bettinelli"
+   },
+   {
+    "qid": "Q96105248",
+    "name": "Enzo Fernández"
+   },
+   {
+    "qid": "Q50825738",
+    "name": "Rayan Aït-Nouri"
+   },
+   {
+    "qid": "Q120277811",
+    "name": "Vitor Reis"
+   },
+   {
+    "qid": "Q73400656",
+    "name": "Joško Gvardiol"
+   },
+   {
+    "qid": "Q96211488",
+    "name": "Matheus Nunes"
+   },
+   {
+    "qid": "Q5879014",
+    "name": "Gerónimo Rulli"
+   },
+   {
+    "qid": "Q122971833",
+    "name": "Ayyoub Bouaddi"
+   },
+   {
+    "qid": "Q118645253",
+    "name": "Nico O'Reilly"
+   },
+   {
+    "qid": "Q132307478",
+    "name": "Allan"
+   },
+   {
+    "qid": "Q52990659",
+    "name": "Antoine Semenyo"
+   },
+   {
+    "qid": "Q111479885",
+    "name": "Abdukodir Khusanov"
+   },
+   {
+    "qid": "Q30729096",
+    "name": "Phil Foden"
+   },
+   {
+    "qid": "Q136668030",
+    "name": "Ryan McAidoo"
+   },
+   {
+    "qid": "Q130360009",
+    "name": "Kaden Braithwaite"
+   },
+   {
+    "qid": "Q139889492",
+    "name": "Floyd Samba"
+   },
+   {
+    "qid": "Q113509374",
+    "name": "Rico Lewis"
+   },
+   {
+    "qid": "Q16056053",
+    "name": "Jack Grealish"
+   },
+   {
+    "qid": "Q116463164",
+    "name": "Claudio Echeverri"
+   },
+   {
+    "qid": "Q133832511",
+    "name": "Jeremy Monga"
+   },
+   {
+    "qid": "Q115106256",
+    "name": "Sverre Nypan"
+   },
+   {
+    "qid": "Q20641319",
+    "name": "Kalvin Phillips"
+   },
+   {
+    "qid": "Q123789134",
+    "name": "Max Alleyne"
+   },
+   {
+    "qid": "Q125253530",
+    "name": "Pierce Charles"
+   },
+   {
+    "qid": "Q28065104",
+    "name": "Omar Marmoush"
+   },
+   {
+    "qid": "Q105477902",
+    "name": "Josh Wilson-Esbrand"
+   },
+   {
+    "qid": "Q131428904",
+    "name": "Max Hudson"
+   },
+   {
+    "qid": null,
+    "name": "Dexter Oliver"
+   },
+   {
+    "qid": "Q137374928",
+    "name": "Kian Noble"
+   },
+   {
+    "qid": "Q137836766",
+    "name": "Tyrone Samba"
+   },
+   {
+    "qid": "Q137433913",
+    "name": "Charlie Gray"
+   },
+   {
+    "qid": "Q131382825",
+    "name": "Divine Mukasa"
+   },
+   {
+    "qid": "Q115044761",
+    "name": "Divin Mubama"
+   },
+   {
+    "qid": "Q120745455",
+    "name": "Spike Brits"
+   },
+   {
+    "qid": "Q123184220",
+    "name": "Jaden Heskey"
+   },
+   {
+    "qid": "Q134547817",
+    "name": "Stephen Mfuni"
+   },
+   {
+    "qid": "Q134543047",
+    "name": "Mathys Detourbet"
+   },
+   {
+    "qid": "Q223843",
+    "name": "Marc-Vivien Foé"
+   }
+  ]
+ }
+}

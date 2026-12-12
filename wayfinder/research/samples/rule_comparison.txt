@@ -1,0 +1,21 @@
+### lenient
+recall of WD-strict vs TM regulars: 282/323 = 87%;  vs all appearing: 416/497 = 84%
+WD-strict w/ TM id but no appearance that season: 518 (55%)
+recall of WD-strict vs TM regulars: 337/339 = 99%;  vs all appearing: 525/539 = 97%
+WD-strict w/ TM id but no appearance that season: 459 (47%)
+retry 0 HTTP Error 500: Internal Server Error
+raw-ewenme/2008_primera_division.csv: TM squad 624 | WD strict 884 | TM squad found in WD: 539 (86%)
+### summer
+recall of WD-strict vs TM regulars: 280/323 = 87%;  vs all appearing: 412/497 = 83%
+WD-strict w/ TM id but no appearance that season: 480 (54%)
+recall of WD-strict vs TM regulars: 331/339 = 98%;  vs all appearing: 482/539 = 89%
+WD-strict w/ TM id but no appearance that season: 254 (35%)
+raw-ewenme/2008_premier_league.csv: TM squad 734 | WD strict 969 | TM squad found in WD: 665 (91%)
+raw-ewenme/2008_primera_division.csv: TM squad 624 | WD strict 714 | TM squad found in WD: 498 (80%)
+### summer_sy
+recall of WD-strict vs TM regulars: 281/323 = 87%;  vs all appearing: 413/497 = 83%
+WD-strict w/ TM id but no appearance that season: 481 (54%)
+recall of WD-strict vs TM regulars: 335/339 = 99%;  vs all appearing: 503/539 = 93%
+WD-strict w/ TM id but no appearance that season: 270 (35%)
+raw-ewenme/2008_premier_league.csv: TM squad 734 | WD strict 986 | TM squad found in WD: 677 (92%)
+raw-ewenme/2008_primera_division.csv: TM squad 624 | WD strict 735 | TM squad found in WD: 512 (82%)

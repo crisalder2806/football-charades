@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.claude/
+pipeline/.cache/
+pipeline/out/
+wayfinder/research/samples/snapshot_full.json

@@ -1,0 +1,10 @@
+SELECT ?p ?sl ?league (MIN(YEAR(?start)) AS ?y0) (MAX(YEAR(?end)) AS ?y1) (SAMPLE(?tm) AS ?tmid) (SAMPLE(?fb) AS ?fbid) WHERE {
+  VALUES ?league { wd:Q9448 wd:Q324867 }
+  ?club wdt:P118 ?league .
+  ?p p:P54 ?st . ?st ps:P54 ?club .
+  OPTIONAL { ?st pq:P580 ?start }
+  OPTIONAL { ?st pq:P582 ?end }
+  ?p wikibase:sitelinks ?sl .
+  OPTIONAL { ?p wdt:P2446 ?tm }
+  OPTIONAL { ?p wdt:P5750 ?fb }
+} GROUP BY ?p ?sl ?league

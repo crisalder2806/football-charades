@@ -1,0 +1,3194 @@
+[
+ {
+  "id": "Q39444",
+  "name": "Ronaldinho",
+  "dob": "1980-03-21",
+  "tm": "3373",
+  "sitelinks": 115,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2003/04",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2007/08",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2008/09",
+    "club": "FC Barcelona",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q1835",
+  "name": "Zinedine Zidane",
+  "dob": "1972-06-23",
+  "tm": "3111",
+  "sitelinks": 147,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2001/02",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2002/03",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2003/04",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q483145",
+  "name": "Luís Figo",
+  "dob": "1972-11-04",
+  "tm": "3446",
+  "sitelinks": 80,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2000/01",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2001/02",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2002/03",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2003/04",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q45901",
+  "name": "Thierry Henry",
+  "dob": "1977-08-17",
+  "tm": "3207",
+  "sitelinks": 104,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2007/08",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2008/09",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2009/10",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2000/01",
+    "club": "Arsenal F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2001/02",
+    "club": "Arsenal F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2002/03",
+    "club": "Arsenal F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2003/04",
+    "club": "Arsenal F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2004/05",
+    "club": "Arsenal F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2005/06",
+    "club": "Arsenal F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2006/07",
+    "club": "Arsenal F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2011/12",
+    "club": "Arsenal F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q10520",
+  "name": "David Beckham",
+  "dob": "1975-05-02",
+  "tm": "3139",
+  "sitelinks": 140,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2003/04",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2007/08",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2000/01",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2001/02",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2002/03",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2003/04",
+    "club": "Manchester United F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q266613",
+  "name": "Wayne Rooney",
+  "dob": "1985-10-24",
+  "tm": "3332",
+  "sitelinks": 101,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2002/03",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2003/04",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2004/05",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2005/06",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2006/07",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2007/08",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2008/09",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2009/10",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2010/11",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2011/12",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2012/13",
+    "club": "Manchester United F.C.",
+    "min": 2019
+   },
+   {
+    "lg": "PL",
+    "season": "2013/14",
+    "club": "Manchester United F.C.",
+    "min": 2448
+   },
+   {
+    "lg": "PL",
+    "season": "2014/15",
+    "club": "Manchester United F.C.",
+    "min": 2876
+   },
+   {
+    "lg": "PL",
+    "season": "2015/16",
+    "club": "Manchester United F.C.",
+    "min": 2410
+   },
+   {
+    "lg": "PL",
+    "season": "2016/17",
+    "club": "Manchester United F.C.",
+    "min": 1540
+   },
+   {
+    "lg": "PL",
+    "season": "2017/18",
+    "club": "Everton F.C.",
+    "min": 2287
+   }
+  ]
+ },
+ {
+  "id": "Q11571",
+  "name": "Cristiano Ronaldo",
+  "dob": "1985-02-05",
+  "tm": "8198",
+  "sitelinks": 215,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2009/10",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2010/11",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2011/12",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2012/13",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 2717
+   },
+   {
+    "lg": "LL",
+    "season": "2013/14",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 2540
+   },
+   {
+    "lg": "LL",
+    "season": "2014/15",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 3099
+   },
+   {
+    "lg": "LL",
+    "season": "2015/16",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 3184
+   },
+   {
+    "lg": "LL",
+    "season": "2016/17",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 2544
+   },
+   {
+    "lg": "LL",
+    "season": "2017/18",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 2297
+   },
+   {
+    "lg": "PL",
+    "season": "2003/04",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2004/05",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2005/06",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2006/07",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2007/08",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2008/09",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2021/22",
+    "club": "Manchester United F.C.",
+    "min": 2459
+   },
+   {
+    "lg": "PL",
+    "season": "2022/23",
+    "club": "Manchester United F.C.",
+    "min": 520
+   }
+  ]
+ },
+ {
+  "id": "Q17500",
+  "name": "Xavi",
+  "dob": "1980-01-25",
+  "tm": "7607",
+  "sitelinks": 96,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2000/01",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2001/02",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2002/03",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2003/04",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2007/08",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2008/09",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2009/10",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2010/11",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2011/12",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2012/13",
+    "club": "FC Barcelona",
+    "min": 2192
+   },
+   {
+    "lg": "LL",
+    "season": "2013/14",
+    "club": "FC Barcelona",
+    "min": 2253
+   },
+   {
+    "lg": "LL",
+    "season": "2014/15",
+    "club": "FC Barcelona",
+    "min": 1780
+   }
+  ]
+ },
+ {
+  "id": "Q17158",
+  "name": "Carles Puyol",
+  "dob": "1978-04-13",
+  "tm": "7594",
+  "sitelinks": 79,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2000/01",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2001/02",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2002/03",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2003/04",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2007/08",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2008/09",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2009/10",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2010/11",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2011/12",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2012/13",
+    "club": "FC Barcelona",
+    "min": 966
+   },
+   {
+    "lg": "LL",
+    "season": "2013/14",
+    "club": "FC Barcelona",
+    "min": 428
+   }
+  ]
+ },
+ {
+  "id": "Q615",
+  "name": "Lionel Messi",
+  "dob": "1987-06-24",
+  "tm": "28003",
+  "sitelinks": 228,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2007/08",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2008/09",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2009/10",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2010/11",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2011/12",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2012/13",
+    "club": "FC Barcelona",
+    "min": 2626
+   },
+   {
+    "lg": "LL",
+    "season": "2013/14",
+    "club": "FC Barcelona",
+    "min": 2502
+   },
+   {
+    "lg": "LL",
+    "season": "2014/15",
+    "club": "FC Barcelona",
+    "min": 3375
+   },
+   {
+    "lg": "LL",
+    "season": "2015/16",
+    "club": "FC Barcelona",
+    "min": 2729
+   },
+   {
+    "lg": "LL",
+    "season": "2016/17",
+    "club": "FC Barcelona",
+    "min": 2832
+   },
+   {
+    "lg": "LL",
+    "season": "2017/18",
+    "club": "FC Barcelona",
+    "min": 2996
+   },
+   {
+    "lg": "LL",
+    "season": "2018/19",
+    "club": "FC Barcelona",
+    "min": 2710
+   },
+   {
+    "lg": "LL",
+    "season": "2019/20",
+    "club": "FC Barcelona",
+    "min": 2880
+   },
+   {
+    "lg": "LL",
+    "season": "2020/21",
+    "club": "FC Barcelona",
+    "min": 3023
+   }
+  ]
+ },
+ {
+  "id": "Q43729",
+  "name": "Andrés Iniesta",
+  "dob": "1984-05-11",
+  "tm": "7600",
+  "sitelinks": 105,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2002/03",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2003/04",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2007/08",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2008/09",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2009/10",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2010/11",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2011/12",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2012/13",
+    "club": "FC Barcelona",
+    "min": 2097
+   },
+   {
+    "lg": "LL",
+    "season": "2013/14",
+    "club": "FC Barcelona",
+    "min": 2488
+   },
+   {
+    "lg": "LL",
+    "season": "2014/15",
+    "club": "FC Barcelona",
+    "min": 1590
+   },
+   {
+    "lg": "LL",
+    "season": "2015/16",
+    "club": "FC Barcelona",
+    "min": 2248
+   },
+   {
+    "lg": "LL",
+    "season": "2016/17",
+    "club": "FC Barcelona",
+    "min": 1331
+   },
+   {
+    "lg": "LL",
+    "season": "2017/18",
+    "club": "FC Barcelona",
+    "min": 1843
+   }
+  ]
+ },
+ {
+  "id": "Q66606355",
+  "name": "Pedri",
+  "dob": "2002-11-25",
+  "tm": "683840",
+  "sitelinks": 71,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2020/21",
+    "club": "FC Barcelona",
+    "min": 2428
+   },
+   {
+    "lg": "LL",
+    "season": "2021/22",
+    "club": "FC Barcelona",
+    "min": 888
+   },
+   {
+    "lg": "LL",
+    "season": "2022/23",
+    "club": "FC Barcelona",
+    "min": 1982
+   },
+   {
+    "lg": "LL",
+    "season": "2023/24",
+    "club": "FC Barcelona",
+    "min": 1482
+   },
+   {
+    "lg": "LL",
+    "season": "2024/25",
+    "club": "FC Barcelona",
+    "min": 2895
+   },
+   {
+    "lg": "LL",
+    "season": "2025/26",
+    "club": "FC Barcelona",
+    "min": 2110
+   },
+   {
+    "lg": "LL",
+    "season": "2026/27",
+    "club": "FC Barcelona",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q113704154",
+  "name": "Lamine Yamal",
+  "dob": "2007-07-13",
+  "tm": "937958",
+  "sitelinks": 102,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2023/24",
+    "club": "FC Barcelona",
+    "min": 2196
+   },
+   {
+    "lg": "LL",
+    "season": "2024/25",
+    "club": "FC Barcelona",
+    "min": 2864
+   },
+   {
+    "lg": "LL",
+    "season": "2025/26",
+    "club": "FC Barcelona",
+    "min": 2270
+   },
+   {
+    "lg": "LL",
+    "season": "2026/27",
+    "club": "FC Barcelona",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q28973866",
+  "name": "Vinícius Júnior",
+  "dob": "2000-07-12",
+  "tm": "371998",
+  "sitelinks": 83,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2018/19",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 864
+   },
+   {
+    "lg": "LL",
+    "season": "2019/20",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 1355
+   },
+   {
+    "lg": "LL",
+    "season": "2020/21",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2021/22",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 2700
+   },
+   {
+    "lg": "LL",
+    "season": "2022/23",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 2833
+   },
+   {
+    "lg": "LL",
+    "season": "2023/24",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 1875
+   },
+   {
+    "lg": "LL",
+    "season": "2024/25",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 2258
+   },
+   {
+    "lg": "LL",
+    "season": "2025/26",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 2825
+   },
+   {
+    "lg": "LL",
+    "season": "2026/27",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q28967995",
+  "name": "Erling Haaland",
+  "dob": "2000-07-21",
+  "tm": "418560",
+  "sitelinks": 99,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2022/23",
+    "club": "Manchester City F.C.",
+    "min": 2777
+   },
+   {
+    "lg": "PL",
+    "season": "2023/24",
+    "club": "Manchester City F.C.",
+    "min": 2558
+   },
+   {
+    "lg": "PL",
+    "season": "2024/25",
+    "club": "Manchester City F.C.",
+    "min": 2743
+   },
+   {
+    "lg": "PL",
+    "season": "2025/26",
+    "club": "Manchester City F.C.",
+    "min": 2959
+   },
+   {
+    "lg": "PL",
+    "season": "2026/27",
+    "club": "Manchester City F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q59306386",
+  "name": "Bukayo Saka",
+  "dob": "2001-09-05",
+  "tm": "433177",
+  "sitelinks": 72,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2018/19",
+    "club": "Arsenal F.C.",
+    "min": 7
+   },
+   {
+    "lg": "PL",
+    "season": "2019/20",
+    "club": "Arsenal F.C.",
+    "min": 1753
+   },
+   {
+    "lg": "PL",
+    "season": "2020/21",
+    "club": "Arsenal F.C.",
+    "min": 2561
+   },
+   {
+    "lg": "PL",
+    "season": "2021/22",
+    "club": "Arsenal F.C.",
+    "min": 2994
+   },
+   {
+    "lg": "PL",
+    "season": "2022/23",
+    "club": "Arsenal F.C.",
+    "min": 3194
+   },
+   {
+    "lg": "PL",
+    "season": "2023/24",
+    "club": "Arsenal F.C.",
+    "min": 2936
+   },
+   {
+    "lg": "PL",
+    "season": "2024/25",
+    "club": "Arsenal F.C.",
+    "min": 1736
+   },
+   {
+    "lg": "PL",
+    "season": "2025/26",
+    "club": "Arsenal F.C.",
+    "min": 2226
+   },
+   {
+    "lg": "PL",
+    "season": "2026/27",
+    "club": "Arsenal F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q459830",
+  "name": "Steven Gerrard",
+  "dob": "1980-05-30",
+  "tm": "3109",
+  "sitelinks": 97,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2000/01",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2001/02",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2002/03",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2003/04",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2004/05",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2005/06",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2006/07",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2007/08",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2008/09",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2009/10",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2010/11",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2011/12",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2012/13",
+    "club": "Liverpool F.C.",
+    "min": 3222
+   },
+   {
+    "lg": "PL",
+    "season": "2013/14",
+    "club": "Liverpool F.C.",
+    "min": 2900
+   },
+   {
+    "lg": "PL",
+    "season": "2014/15",
+    "club": "Liverpool F.C.",
+    "min": 2236
+   }
+  ]
+ },
+ {
+  "id": "Q41533",
+  "name": "Frank Lampard",
+  "dob": "1978-06-20",
+  "tm": "3163",
+  "sitelinks": 104,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2000/01",
+    "club": "West Ham United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2001/02",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2002/03",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2003/04",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2004/05",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2005/06",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2006/07",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2007/08",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2008/09",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2009/10",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2010/11",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2011/12",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2012/13",
+    "club": "Chelsea F.C.",
+    "min": 1903
+   },
+   {
+    "lg": "PL",
+    "season": "2013/14",
+    "club": "Chelsea F.C.",
+    "min": 1701
+   },
+   {
+    "lg": "PL",
+    "season": "2014/15",
+    "club": "Manchester City F.C.",
+    "min": 989
+   }
+  ]
+ },
+ {
+  "id": "Q42731",
+  "name": "Fernando Torres",
+  "dob": "1984-03-20",
+  "tm": "7767",
+  "sitelinks": 92,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2002/03",
+    "club": "Atlético Madrid",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2003/04",
+    "club": "Atlético Madrid",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "Atlético Madrid",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "Atlético Madrid",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "Atlético Madrid",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2015/16",
+    "club": "Atlético Madrid",
+    "min": 1692
+   },
+   {
+    "lg": "LL",
+    "season": "2016/17",
+    "club": "Atlético Madrid",
+    "min": 1418
+   },
+   {
+    "lg": "LL",
+    "season": "2017/18",
+    "club": "Atlético Madrid",
+    "min": 966
+   },
+   {
+    "lg": "PL",
+    "season": "2007/08",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2008/09",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2009/10",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2010/11",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2011/12",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2012/13",
+    "club": "Chelsea F.C.",
+    "min": 2571
+   },
+   {
+    "lg": "PL",
+    "season": "2013/14",
+    "club": "Chelsea F.C.",
+    "min": 1571
+   },
+   {
+    "lg": "PL",
+    "season": "2014/15",
+    "club": "Chelsea F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q3195361",
+  "name": "Kepa Arrizabalaga",
+  "dob": "1994-10-03",
+  "tm": "192279",
+  "sitelinks": 62,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "Athletic Club",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "Athletic Club",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "Athletic Club",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2007/08",
+    "club": "Athletic Club",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2008/09",
+    "club": "Athletic Club",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2009/10",
+    "club": "Athletic Club",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2010/11",
+    "club": "Athletic Club",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2011/12",
+    "club": "Athletic Club",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2016/17",
+    "club": "Athletic Club",
+    "min": 2016
+   },
+   {
+    "lg": "LL",
+    "season": "2017/18",
+    "club": "Athletic Club",
+    "min": 2700
+   },
+   {
+    "lg": "LL",
+    "season": "2023/24",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 1197
+   },
+   {
+    "lg": "PL",
+    "season": "2018/19",
+    "club": "Chelsea F.C.",
+    "min": 3240
+   },
+   {
+    "lg": "PL",
+    "season": "2019/20",
+    "club": "Chelsea F.C.",
+    "min": 2970
+   },
+   {
+    "lg": "PL",
+    "season": "2020/21",
+    "club": "Chelsea F.C.",
+    "min": 585
+   },
+   {
+    "lg": "PL",
+    "season": "2021/22",
+    "club": "Chelsea F.C.",
+    "min": 360
+   },
+   {
+    "lg": "PL",
+    "season": "2022/23",
+    "club": "Chelsea F.C.",
+    "min": 2565
+   },
+   {
+    "lg": "PL",
+    "season": "2023/24",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2024/25",
+    "club": "AFC Bournemouth / Chelsea F.C.",
+    "min": 2790
+   },
+   {
+    "lg": "PL",
+    "season": "2025/26",
+    "club": "Arsenal F.C.",
+    "min": 90
+   },
+   {
+    "lg": "PL",
+    "season": "2026/27",
+    "club": "Arsenal F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q531814",
+  "name": "Kaká",
+  "dob": "1982-04-22",
+  "tm": "3366",
+  "sitelinks": 100,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2009/10",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2010/11",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2011/12",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2012/13",
+    "club": "Real Madrid Club de Fútbol",
+    "min": 963
+   }
+  ]
+ },
+ {
+  "id": "Q529207",
+  "name": "Ronaldo",
+  "dob": "1976-09-18",
+  "tm": "3140",
+  "sitelinks": 125,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2002/03",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2003/04",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q216142",
+  "name": "Alex",
+  "dob": "1982-06-17",
+  "tm": "15420",
+  "sitelinks": 47,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2004/05",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2005/06",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2006/07",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2007/08",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2008/09",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2009/10",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2010/11",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2011/12",
+    "club": "Chelsea F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q20994118",
+  "name": "Rodri",
+  "dob": "1996-06-22",
+  "tm": "357565",
+  "sitelinks": 75,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2015/16",
+    "club": "Villarreal CF",
+    "min": 94
+   },
+   {
+    "lg": "LL",
+    "season": "2016/17",
+    "club": "Villarreal CF",
+    "min": 837
+   },
+   {
+    "lg": "LL",
+    "season": "2017/18",
+    "club": "Villarreal CF",
+    "min": 3228
+   },
+   {
+    "lg": "LL",
+    "season": "2018/19",
+    "club": "Atlético Madrid",
+    "min": 2742
+   },
+   {
+    "lg": "LL",
+    "season": "2026/27",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2018/19",
+    "club": "Manchester City F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2019/20",
+    "club": "Manchester City F.C.",
+    "min": 2486
+   },
+   {
+    "lg": "PL",
+    "season": "2020/21",
+    "club": "Manchester City F.C.",
+    "min": 2748
+   },
+   {
+    "lg": "PL",
+    "season": "2021/22",
+    "club": "Manchester City F.C.",
+    "min": 2888
+   },
+   {
+    "lg": "PL",
+    "season": "2022/23",
+    "club": "Manchester City F.C.",
+    "min": 2921
+   },
+   {
+    "lg": "PL",
+    "season": "2023/24",
+    "club": "Manchester City F.C.",
+    "min": 2938
+   },
+   {
+    "lg": "PL",
+    "season": "2024/25",
+    "club": "Manchester City F.C.",
+    "min": 73
+   },
+   {
+    "lg": "PL",
+    "season": "2025/26",
+    "club": "Manchester City F.C.",
+    "min": 1514
+   },
+   {
+    "lg": "PL",
+    "season": "2026/27",
+    "club": "Manchester City F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q1773187",
+  "name": "Rodri",
+  "dob": "1984-08-17",
+  "tm": "8163",
+  "sitelinks": 22,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2007/08",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2008/09",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2010/11",
+    "club": "Hércules CF",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2012/13",
+    "club": "Rayo Vallecano",
+    "min": 211
+   },
+   {
+    "lg": "LL",
+    "season": "2013/14",
+    "club": "Rayo Vallecano",
+    "min": 90
+   }
+  ]
+ },
+ {
+  "id": "Q2411076",
+  "name": "Rodri",
+  "dob": "1990-06-06",
+  "tm": "117549",
+  "sitelinks": 19,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2010/11",
+    "club": "Sevilla FC",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2012/13",
+    "club": "Real Zaragoza",
+    "min": 634
+   },
+   {
+    "lg": "LL",
+    "season": "2013/14",
+    "club": "Unión Deportiva Almería",
+    "min": 1898
+   },
+   {
+    "lg": "LL",
+    "season": "2018/19",
+    "club": "Real Valladolid",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2019/20",
+    "club": "Real Valladolid",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2020/21",
+    "club": "Real Valladolid",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2022/23",
+    "club": "Real Valladolid",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2024/25",
+    "club": "Real Valladolid",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q26517",
+  "name": "Luis Suárez",
+  "dob": "1987-01-24",
+  "tm": "44352",
+  "sitelinks": 113,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2013/14",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2014/15",
+    "club": "FC Barcelona",
+    "min": 2179
+   },
+   {
+    "lg": "LL",
+    "season": "2015/16",
+    "club": "FC Barcelona",
+    "min": 3150
+   },
+   {
+    "lg": "LL",
+    "season": "2016/17",
+    "club": "FC Barcelona",
+    "min": 2862
+   },
+   {
+    "lg": "LL",
+    "season": "2017/18",
+    "club": "FC Barcelona",
+    "min": 2902
+   },
+   {
+    "lg": "LL",
+    "season": "2018/19",
+    "club": "FC Barcelona",
+    "min": 2829
+   },
+   {
+    "lg": "LL",
+    "season": "2019/20",
+    "club": "FC Barcelona",
+    "min": 2001
+   },
+   {
+    "lg": "LL",
+    "season": "2020/21",
+    "club": "Atlético Madrid / FC Barcelona",
+    "min": 2522
+   },
+   {
+    "lg": "LL",
+    "season": "2021/22",
+    "club": "Atlético Madrid",
+    "min": 1835
+   },
+   {
+    "lg": "PL",
+    "season": "2011/12",
+    "club": "Liverpool F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2012/13",
+    "club": "Liverpool F.C.",
+    "min": 2955
+   },
+   {
+    "lg": "PL",
+    "season": "2013/14",
+    "club": "Liverpool F.C.",
+    "min": 2965
+   }
+  ]
+ },
+ {
+  "id": "Q28736721",
+  "name": "Luis Suárez",
+  "dob": "1997-12-02",
+  "tm": "424784",
+  "sitelinks": 33,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2020/21",
+    "club": "Granada CF",
+    "min": 1519
+   },
+   {
+    "lg": "LL",
+    "season": "2021/22",
+    "club": "Granada CF",
+    "min": 2855
+   },
+   {
+    "lg": "LL",
+    "season": "2022/23",
+    "club": "Unión Deportiva Almería",
+    "min": 1480
+   },
+   {
+    "lg": "LL",
+    "season": "2023/24",
+    "club": "Unión Deportiva Almería",
+    "min": 920
+   },
+   {
+    "lg": "PL",
+    "season": "2016/17",
+    "club": "Watford F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2017/18",
+    "club": "Watford F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2018/19",
+    "club": "Watford F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2019/20",
+    "club": "Watford F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q314494",
+  "name": "Raúl Bravo",
+  "dob": "1981-04-14",
+  "tm": "3771",
+  "sitelinks": 31,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2001/02",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2002/03",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2003/04",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2008/09",
+    "club": "Club Deportivo Numancia de Soria",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2011/12",
+    "club": "Rayo Vallecano",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2002/03",
+    "club": "Leeds United F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q311089",
+  "name": "Juan Carlos Valerón",
+  "dob": "1975-06-17",
+  "tm": "7501",
+  "sitelinks": 40,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2000/01",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2001/02",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2002/03",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2003/04",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2007/08",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2008/09",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2009/10",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2010/11",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2012/13",
+    "club": "Deportivo de A Coruña",
+    "min": 2270
+   },
+   {
+    "lg": "LL",
+    "season": "2015/16",
+    "club": "UD Las Palmas",
+    "min": 375
+   }
+  ]
+ },
+ {
+  "id": "Q45626",
+  "name": "Ruud van Nistelrooy",
+  "dob": "1976-07-01",
+  "tm": "3407",
+  "sitelinks": 76,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2007/08",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2008/09",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2009/10",
+    "club": "Real Madrid Club de Fútbol",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2011/12",
+    "club": "Málaga CF",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2001/02",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2002/03",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2003/04",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2004/05",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2005/06",
+    "club": "Manchester United F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q29566",
+  "name": "Michael Carrick",
+  "dob": "1981-07-28",
+  "tm": "3878",
+  "sitelinks": 70,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2000/01",
+    "club": "West Ham United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2001/02",
+    "club": "West Ham United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2002/03",
+    "club": "West Ham United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2004/05",
+    "club": "Tottenham Hotspur F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2005/06",
+    "club": "Tottenham Hotspur F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2006/07",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2007/08",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2008/09",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2009/10",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2010/11",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2011/12",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2012/13",
+    "club": "Manchester United F.C.",
+    "min": 3043
+   },
+   {
+    "lg": "PL",
+    "season": "2013/14",
+    "club": "Manchester United F.C.",
+    "min": 2413
+   },
+   {
+    "lg": "PL",
+    "season": "2014/15",
+    "club": "Manchester United F.C.",
+    "min": 1457
+   },
+   {
+    "lg": "PL",
+    "season": "2015/16",
+    "club": "Manchester United F.C.",
+    "min": 1975
+   },
+   {
+    "lg": "PL",
+    "season": "2016/17",
+    "club": "Manchester United F.C.",
+    "min": 1599
+   },
+   {
+    "lg": "PL",
+    "season": "2017/18",
+    "club": "Manchester United F.C.",
+    "min": 109
+   }
+  ]
+ },
+ {
+  "id": "Q2347391",
+  "name": "Steve Watson",
+  "dob": "1974-04-01",
+  "tm": "3309",
+  "sitelinks": 11,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2000/01",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2001/02",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2002/03",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2003/04",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2004/05",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2005/06",
+    "club": "West Bromwich Albion F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q310040",
+  "name": "Tony Hibbert",
+  "dob": "1981-02-20",
+  "tm": "3614",
+  "sitelinks": 40,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2000/01",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2001/02",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2002/03",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2003/04",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2004/05",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2005/06",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2006/07",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2007/08",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2008/09",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2009/10",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2010/11",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2011/12",
+    "club": "Everton F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2012/13",
+    "club": "Everton F.C.",
+    "min": 431
+   },
+   {
+    "lg": "PL",
+    "season": "2013/14",
+    "club": "Everton F.C.",
+    "min": 3
+   },
+   {
+    "lg": "PL",
+    "season": "2014/15",
+    "club": "Everton F.C.",
+    "min": 331
+   },
+   {
+    "lg": "PL",
+    "season": "2015/16",
+    "club": "Everton F.C.",
+    "min": 45
+   }
+  ]
+ },
+ {
+  "id": "Q433702",
+  "name": "Trevor Sinclair",
+  "dob": "1973-03-02",
+  "tm": "3253",
+  "sitelinks": 25,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2000/01",
+    "club": "West Ham United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2001/02",
+    "club": "West Ham United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2002/03",
+    "club": "West Ham United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2003/04",
+    "club": "Manchester City F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2004/05",
+    "club": "Manchester City F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2005/06",
+    "club": "Manchester City F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2006/07",
+    "club": "Manchester City F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q3231903",
+  "name": "Jurica Vučko",
+  "dob": "1976-10-08",
+  "tm": "44256",
+  "sitelinks": 13,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2000/01",
+    "club": "Deportivo Alavés",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2001/02",
+    "club": "Deportivo Alavés",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q223176",
+  "name": "Jimmy Floyd Hasselbaink",
+  "dob": "1972-03-27",
+  "tm": "3175",
+  "sitelinks": 47,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2000/01",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2001/02",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2002/03",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2003/04",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2004/05",
+    "club": "Middlesbrough F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2005/06",
+    "club": "Middlesbrough F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2006/07",
+    "club": "Charlton Athletic F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q2707459",
+  "name": "Kaba Diawara",
+  "dob": "1975-12-16",
+  "tm": "5571",
+  "sitelinks": 15,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2000/01",
+    "club": "West Ham United F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q707822",
+  "name": "Petr Kouba",
+  "dob": "1969-01-28",
+  "tm": "9520",
+  "sitelinks": 23,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2000/01",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q145808",
+  "name": "Sergio González",
+  "dob": "1976-11-10",
+  "tm": "7500",
+  "sitelinks": 30,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2000/01",
+    "club": "RCD Espanyol de Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2001/02",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2002/03",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2003/04",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2004/05",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2005/06",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2006/07",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2007/08",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2008/09",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2009/10",
+    "club": "Deportivo de A Coruña",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2010/11",
+    "club": "Levante UD",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q5406522",
+  "name": "Lewis Grabban",
+  "dob": "1988-01-12",
+  "tm": "35413",
+  "sitelinks": 20,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2015/16",
+    "club": "Norwich City F.C.",
+    "min": 819
+   },
+   {
+    "lg": "PL",
+    "season": "2016/17",
+    "club": "AFC Bournemouth",
+    "min": 57
+   },
+   {
+    "lg": "PL",
+    "season": "2017/18",
+    "club": "AFC Bournemouth",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2018/19",
+    "club": "AFC Bournemouth",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2019/20",
+    "club": "AFC Bournemouth",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2022/23",
+    "club": "AFC Bournemouth",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2023/24",
+    "club": "AFC Bournemouth",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2024/25",
+    "club": "AFC Bournemouth",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2025/26",
+    "club": "AFC Bournemouth",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2026/27",
+    "club": "AFC Bournemouth",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q124219755",
+  "name": "Sidiki Cherif",
+  "dob": "2006-12-15",
+  "tm": "986288",
+  "sitelinks": 12,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2026/27",
+    "club": "Coventry City F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q56085180",
+  "name": "Jonathan David",
+  "dob": "2000-01-14",
+  "tm": "533738",
+  "sitelinks": 43,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2026/27",
+    "club": "Atlético Madrid",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q4761998",
+  "name": "Ange-Freddy Plumain",
+  "dob": "1995-03-02",
+  "tm": "182912",
+  "sitelinks": 13,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2013/14",
+    "club": "Fulham F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2018/19",
+    "club": "Fulham F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2020/21",
+    "club": "Fulham F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2022/23",
+    "club": "Fulham F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2023/24",
+    "club": "Fulham F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2024/25",
+    "club": "Fulham F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2025/26",
+    "club": "Fulham F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2026/27",
+    "club": "Fulham F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q50315237",
+  "name": "Riqui Puig",
+  "dob": "1999-08-13",
+  "tm": "331511",
+  "sitelinks": 41,
+  "seasons": [
+   {
+    "lg": "LL",
+    "season": "2018/19",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2019/20",
+    "club": "FC Barcelona",
+    "min": 507
+   },
+   {
+    "lg": "LL",
+    "season": "2020/21",
+    "club": "FC Barcelona",
+    "min": 282
+   },
+   {
+    "lg": "LL",
+    "season": "2021/22",
+    "club": "FC Barcelona",
+    "min": 475
+   },
+   {
+    "lg": "LL",
+    "season": "2022/23",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2023/24",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2024/25",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2025/26",
+    "club": "FC Barcelona",
+    "min": null
+   },
+   {
+    "lg": "LL",
+    "season": "2026/27",
+    "club": "FC Barcelona",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q65029821",
+  "name": "Wesley Fofana",
+  "dob": "2000-12-17",
+  "tm": "475411",
+  "sitelinks": 39,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2020/21",
+    "club": "Leicester City F.C.",
+    "min": 2265
+   },
+   {
+    "lg": "PL",
+    "season": "2021/22",
+    "club": "Leicester City F.C.",
+    "min": 630
+   },
+   {
+    "lg": "PL",
+    "season": "2022/23",
+    "club": "Chelsea F.C.",
+    "min": 1367
+   },
+   {
+    "lg": "PL",
+    "season": "2023/24",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2024/25",
+    "club": "Chelsea F.C.",
+    "min": 1176
+   },
+   {
+    "lg": "PL",
+    "season": "2025/26",
+    "club": "Chelsea F.C.",
+    "min": 1726
+   },
+   {
+    "lg": "PL",
+    "season": "2026/27",
+    "club": "Chelsea F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q80712",
+  "name": "Michael Keane",
+  "dob": "1993-01-11",
+  "tm": "118534",
+  "sitelinks": 45,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2011/12",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2012/13",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2013/14",
+    "club": "Manchester United F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2014/15",
+    "club": "Burnley F.C. / Manchester United F.C.",
+    "min": 1641
+   },
+   {
+    "lg": "PL",
+    "season": "2016/17",
+    "club": "Burnley F.C.",
+    "min": 3150
+   },
+   {
+    "lg": "PL",
+    "season": "2017/18",
+    "club": "Everton F.C.",
+    "min": 2560
+   },
+   {
+    "lg": "PL",
+    "season": "2018/19",
+    "club": "Everton F.C.",
+    "min": 2970
+   },
+   {
+    "lg": "PL",
+    "season": "2019/20",
+    "club": "Everton F.C.",
+    "min": 2556
+   },
+   {
+    "lg": "PL",
+    "season": "2020/21",
+    "club": "Everton F.C.",
+    "min": 2990
+   },
+   {
+    "lg": "PL",
+    "season": "2021/22",
+    "club": "Everton F.C.",
+    "min": 2792
+   },
+   {
+    "lg": "PL",
+    "season": "2022/23",
+    "club": "Everton F.C.",
+    "min": 983
+   },
+   {
+    "lg": "PL",
+    "season": "2023/24",
+    "club": "Everton F.C.",
+    "min": 438
+   },
+   {
+    "lg": "PL",
+    "season": "2024/25",
+    "club": "Everton F.C.",
+    "min": 1046
+   },
+   {
+    "lg": "PL",
+    "season": "2025/26",
+    "club": "Everton F.C.",
+    "min": 2590
+   },
+   {
+    "lg": "PL",
+    "season": "2026/27",
+    "club": "Everton F.C.",
+    "min": null
+   }
+  ]
+ },
+ {
+  "id": "Q18336397",
+  "name": "Dominic Solanke",
+  "dob": "1997-09-14",
+  "tm": "258889",
+  "sitelinks": 42,
+  "seasons": [
+   {
+    "lg": "PL",
+    "season": "2014/15",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2015/16",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2016/17",
+    "club": "Chelsea F.C.",
+    "min": null
+   },
+   {
+    "lg": "PL",
+    "season": "2017/18",
+    "club": "Liverpool F.C.",
+    "min": 582
+   },
+   {
+    "lg": "PL",
+    "season": "2018/19",
+    "club": "AFC Bournemouth / Liverpool F.C.",
+    "min": 341
+   },
+   {
+    "lg": "PL",
+    "season": "2019/20",
+    "club": "AFC Bournemouth",
+    "min": 1644
+   },
+   {
+    "lg": "PL",
+    "season": "2022/23",
+    "club": "AFC Bournemouth",
+    "min": 2873
+   },
+   {
+    "lg": "PL",
+    "season": "2023/24",
+    "club": "AFC Bournemouth",
+    "min": 3333
+   },
+   {
+    "lg": "PL",
+    "season": "2024/25",
+    "club": "AFC Bournemouth / Tottenham Hotspur F.C.",
+    "min": 2206
+   },
+   {
+    "lg": "PL",
+    "season": "2025/26",
+    "club": "Tottenham Hotspur F.C.",
+    "min": 1001
+   },
+   {
+    "lg": "PL",
+    "season": "2026/27",
+    "club": "Tottenham Hotspur F.C.",
+    "min": null
+   }
+  ]
+ }
+]

@@ -1,0 +1,4 @@
+qid,name,note
+# Display-name overrides: QID -> name shown in the game. The default is the enwiki title minus its trailing "(...)".
+Q11576,Raúl,enwiki title is "Raúl González"
+Q529207,Ronaldo Nazário,enwiki title is "Ronaldo (Brazilian footballer)"; avoid clash with Cristiano Ronaldo

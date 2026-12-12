@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>Charade cầu thủ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p id="error" class="error" role="alert" hidden></p>
+
+  <main id="config" class="screen" hidden>
+    <h1>Charade cầu thủ</h1>
+
+    <fieldset class="f-leagues">
+      <legend>Giải</legend>
+      <div id="leagues" class="checks"></div>
+    </fieldset>
+
+    <fieldset class="f-seasons">
+      <legend>Khoảng mùa giải</legend>
+      <div class="row">
+        <label>Từ mùa <select id="season-from"></select></label>
+        <label>Đến mùa <select id="season-to"></select></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="f-difficulty">
+      <legend>Độ khó</legend>
+      <div id="difficulty" class="segmented"></div>
+    </fieldset>
+
+    <div class="start-box">
+      <p id="count" class="count" aria-live="polite"></p>
+      <button id="start" class="primary" type="button">Bắt đầu</button>
+    </div>
+
+    <section class="search">
+      <label for="search">Chọn đích danh</label>
+      <input id="search" type="search" placeholder="Gõ tên cầu thủ" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <ul id="results" class="results"></ul>
+    </section>
+  </main>
+
+  <main id="play" class="play" hidden>
+    <button id="back-config" class="link" type="button">← Cấu hình</button>
+    <div class="stage">
+      <h2 id="name" class="name"></h2>
+    </div>
+    <button id="shuffle" class="shuffle" type="button" aria-label="Shuffle" title="Shuffle">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/>
+      </svg>
+    </button>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
